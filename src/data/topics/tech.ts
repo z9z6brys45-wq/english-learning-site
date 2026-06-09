@@ -1,0 +1,166 @@
+import type { Topic } from '../../types';
+
+export const techTopics: Topic[] = [
+  {
+    id: 'social-media',
+    title: { en: 'Social Media', zh: '社交媒体' },
+    category: 'tech',
+    level: 'beginner',
+    icon: 'MessageCircle',
+    sentences: [
+      { en: "I spend way too much time on social media. It's a bit of a love-hate relationship.", zh: '我在社交媒体上花了太多时间，有点爱恨交加的关系。', ipa: 'aɪ spend weɪ tuː mʌtʃ taɪm ɒn ˈsəʊʃəl ˈmiːdiə ɪts ə bɪt əv ə lʌv heɪt rɪˈleɪʃənʃɪp', tags: ['social-media', 'honest'] },
+      { en: "I mainly use Instagram to keep up with friends and share photos of my daily life.", zh: '我主要用Instagram来了解朋友的近况和分享日常照片。', ipa: 'aɪ ˈmeɪnli juːz ˈɪnstəgræm tə kiːp ʌp wɪð frendz ənd ʃeə ˈfəʊtəʊz əv maɪ ˈdeɪli laɪf', tags: ['instagram', 'daily-use'] },
+      { en: "I've been trying to cut down on mindless scrolling. It's a real time suck.", zh: '我一直在努力减少无意识的刷手机，真的很浪费时间。', ipa: 'aɪv bɪn ˈtraɪɪŋ tə kʌt daʊn ɒn ˈmaɪndləs ˈskrəʊlɪŋ ɪts ə rɪəl taɪm sʌk', tags: ['habit', 'time-wasting'] },
+      { en: "TikTok's algorithm is scary good — it knows exactly what I want to watch.", zh: 'TikTok的算法好到吓人——它完全知道我想看什么。', ipa: 'ˈtɪktɒks ˈælgərɪðəm ɪz ˈskeəri gʊd ɪt nəʊz ɪgˈzæktli wɒt aɪ wɒnt tə wɒtʃ', tags: ['tiktok', 'algorithm'] },
+      { en: "I follow a lot of educational accounts on social media, so at least I'm learning something.", zh: '我在社交媒体上关注了很多教育类账号，所以至少我在学东西。', ipa: 'aɪ ˈfɒləʊ ə lɒt əv ˌedjʊˈkeɪʃənəl əˈkaʊnts ɒn ˈsəʊʃəl ˈmiːdiə səʊ ət liːst aɪm ˈlɜːnɪŋ ˈsʌmθɪŋ', tags: ['educational', 'positive'] },
+      { en: "Social media can be pretty toxic sometimes. I have to remind myself that people only post their highlight reel.", zh: '社交媒体有时候可能很有毒，我得提醒自己别人只发了他们的高光时刻。', ipa: 'ˈsəʊʃəl ˈmiːdiə kən biː ˈprɪti ˈtɒksɪk ˈsʌmtaɪmz aɪ hæv tə rɪˈmaɪnd maɪˈself ðæt ˈpiːpəl ˈəʊnli pəʊst ðeə ˈhaɪlaɪt riːl', tags: ['toxic', 'reflection'] },
+      { en: "Are you on any social media platforms? I'd love to follow you.", zh: '你在社交媒体上吗？我想关注你。', ipa: 'ɑː juː ɒn ˈeni ˈsəʊʃəl ˈmiːdiə ˈplætfɔːmz aɪd lʌv tə ˈfɒləʊ juː', tags: ['question', 'connection'] },
+      { en: "I recently did a social media detox for a month. It was surprisingly liberating.", zh: '我最近做了一个月的社交媒体戒断，出乎意料地让人感到自由。', ipa: 'aɪ ˈriːsəntli dɪd ə ˈsəʊʃəl ˈmiːdiə ˈdiːtɒks fɔːr ə mʌnθ ɪt wəz səˈpraɪzɪŋli ˈlɪbəreɪtɪŋ', tags: ['detox', 'experience'] },
+    ],
+    dialogues: [
+      {
+        title: { en: 'Talking About Social Media Habits', zh: '谈论社交媒体习惯' },
+        lines: [
+          { speaker: 'A', en: "How much time do you spend on social media every day?", zh: '你每天在社交媒体上花多少时间？', ipa: 'haʊ mʌtʃ taɪm duː juː spend ɒn ˈsəʊʃəl ˈmiːdiə ˈevri deɪ' },
+          { speaker: 'B', en: "Probably more than I'd like to admit. My screen time report is always a wake-up call.", zh: '可能比我愿意承认的多。我的屏幕时间报告总是一个警钟。', ipa: 'ˈprɒbəbli mɔː ðæn aɪd laɪk tə ədˈmɪt maɪ skriːn taɪm rɪˈpɔːt ɪz ˈɔːlweɪz ə weɪk ʌp kɔːl' },
+          { speaker: 'A', en: "Same here. I've started leaving my phone in another room when I work.", zh: '我也是。我开始在工作时把手机放在另一个房间了。', ipa: 'seɪm hɪə aɪv ˈstɑːtɪd ˈliːvɪŋ maɪ fəʊn ɪn əˈnʌðə ruːm wen aɪ wɜːk' },
+        ],
+      },
+    ],
+    vocabulary: [
+      { en: 'love-hate relationship', zh: '爱恨交加的关系', ipa: 'lʌv heɪt rɪˈleɪʃənʃɪp', partOfSpeech: 'n.' },
+      { en: "keep up with (someone)", zh: '了解（某人的）近况', ipa: 'kiːp ʌp wɪð', partOfSpeech: 'phrasal verb' },
+      { en: 'mindless scrolling', zh: '无意识地刷手机', ipa: 'ˈmaɪndləs ˈskrəʊlɪŋ', partOfSpeech: 'n.' },
+      { en: 'highlight reel', zh: '精彩片段集锦（比喻）', ipa: 'ˈhaɪlaɪt riːl', partOfSpeech: 'n.' },
+      { en: 'social media detox', zh: '社交媒体戒断', ipa: 'ˈsəʊʃəl ˈmiːdiə ˈdiːtɒks', partOfSpeech: 'n.' },
+      { en: 'wake-up call', zh: '警钟，令人警醒的事', ipa: 'weɪk ʌp kɔːl', partOfSpeech: 'n.' },
+      { en: 'toxic', zh: '有毒的，令人不快的', ipa: 'ˈtɒksɪk', partOfSpeech: 'adj.' },
+      { en: 'liberating', zh: '令人感到自由的', ipa: 'ˈlɪbəreɪtɪŋ', partOfSpeech: 'adj.' },
+    ],
+    tips: {
+      en: "Talking about social media habits is very relatable. 'Highlight reel' is a powerful metaphor — it means people only show their best moments, not their struggles. 'Mindless scrolling' is the go-to phrase for that zombie-like phone browsing we all do.",
+      zh: '谈论社交媒体习惯很有共鸣。Highlight reel 是一个有力的比喻——指人们只展示最好的时刻，不说困难。Mindless scrolling 是描述那种像丧尸一样刷手机的首选短语。',
+    },
+  },
+  {
+    id: 'smartphones',
+    title: { en: 'Smartphones & Devices', zh: '手机和电子设备' },
+    category: 'tech',
+    level: 'beginner',
+    icon: 'Smartphone',
+    sentences: [
+      { en: "My phone is basically an extension of my arm at this point. I feel lost without it.", zh: '我的手机现在基本上是我的手臂延伸，没有它我就感觉很迷茫。', ipa: 'maɪ fəʊn ɪz ˈbeɪsɪkəli ən ɪkˈstenʃən əv maɪ ɑːm ət ðɪs pɔɪnt aɪ fiːl lɒst wɪˈðaʊt ɪt', tags: ['phone', 'dependency'] },
+      { en: "I recently upgraded to the latest iPhone. The camera quality is insane!", zh: '我最近升级到了最新款iPhone，相机质量太厉害了！', ipa: 'aɪ ˈriːsəntli ˌʌpˈgreɪdɪd tə ðə ˈleɪtɪst ˈaɪfəʊn ðə ˈkæmərə ˈkwɒləti ɪz ɪnˈseɪn', tags: ['iphone', 'camera'] },
+      { en: "I try not to upgrade every year — it feels so wasteful.", zh: '我尽量不每年都升级——感觉很浪费。', ipa: 'aɪ traɪ nɒt tə ˌʌpˈgreɪd ˈevri jɪər ɪt fiːlz səʊ ˈweɪstfəl', tags: ['upgrade', 'eco-conscious'] },
+      { en: "I'm an Android person. I prefer the customization options.", zh: '我是安卓用户，我更喜欢它的自定义选项。', ipa: 'aɪm ən ˈændrɔɪd ˈpɜːsən aɪ prɪˈfɜː ðə ˌkʌstəmaɪˈzeɪʃən ˈɒpʃənz', tags: ['android', 'preference'] },
+      { en: "My phone battery barely lasts half a day anymore. I think it's time for a new one.", zh: '我的手机电池现在基本撑不了半天了，我觉得该换新的了。', ipa: 'maɪ fəʊn ˈbætəri ˈbeəli lɑːsts hɑːf ə deɪ ˌeniˈmɔːr aɪ θɪŋk ɪts taɪm fɔːr ə njuː wʌn', tags: ['battery', 'old-phone'] },
+      { en: "I use my phone for pretty much everything — navigation, banking, reading, you name it.", zh: '我几乎什么都用手机——导航、银行、阅读，应有尽有。', ipa: 'aɪ juːz maɪ fəʊn fɔː ˈprɪti mʌtʃ ˈevriθɪŋ ˌnævɪˈgeɪʃən ˈbæŋkɪŋ ˈriːdɪŋ juː neɪm ɪt', tags: ['multifunctional', 'phone'] },
+      { en: "What phone do you have? Would you recommend it?", zh: '你用的什么手机？你会推荐它吗？', ipa: 'wɒt fəʊn duː juː hæv wʊd juː ˌrekəˈmend ɪt', tags: ['question', 'recommendation'] },
+      { en: "I'm thinking about switching to a flip phone to reduce screen time. But I don't know if I could actually do it.", zh: '我在考虑换一个翻盖机来减少屏幕时间，但不知道能不能真正做到。', ipa: 'aɪm ˈθɪŋkɪŋ əˈbaʊt ˈswɪtʃɪŋ tə ə flɪp fəʊn tə rɪˈdjuːs skriːn taɪm bət aɪ dəʊnt nəʊ ɪf aɪ kʊd ˈæktʃuəli duː ɪt', tags: ['flip-phone', 'experiment'] },
+    ],
+    dialogues: [
+      {
+        title: { en: 'Comparing Phone Preferences', zh: '比较手机偏好' },
+        lines: [
+          { speaker: 'A', en: "Are you team iPhone or team Android?", zh: '你是iPhone阵营还是Android阵营？', ipa: 'ɑː juː tiːm ˈaɪfəʊn ɔː tiːm ˈændrɔɪd' },
+          { speaker: 'B', en: "I've been an iPhone user for years. I'm just too deep in the ecosystem to switch.", zh: '我用了好多年iPhone了，我太深陷在苹果生态里了，没法换。', ipa: 'aɪv bɪn ən ˈaɪfəʊn ˈjuːzə fɔː jɪəz aɪm dʒʌst tuː diːp ɪn ði ˈiːkəʊsɪstəm tə swɪtʃ' },
+          { speaker: 'A', en: "I get that. The ecosystem lock-in is real. I'm the same way.", zh: '我理解，生态绑定的确是真的。我也一样。', ipa: 'aɪ get ðæt ði ˈiːkəʊsɪstəm lɒk ɪn ɪz rɪəl aɪm ðə seɪm weɪ' },
+        ],
+      },
+    ],
+    vocabulary: [
+      { en: 'extension of my arm', zh: '手臂的延伸（比喻离不开）', ipa: 'ɪkˈstenʃən əv maɪ ɑːm', partOfSpeech: 'metaphor' },
+      { en: 'upgrade', zh: '升级', ipa: 'ˌʌpˈgreɪd', partOfSpeech: 'v./n.' },
+      { en: 'insane', zh: '疯狂的，超级好的（俚语）', ipa: 'ɪnˈseɪn', partOfSpeech: 'adj./slang' },
+      { en: 'ecosystem lock-in', zh: '生态系统绑定', ipa: 'ˈiːkəʊsɪstəm lɒk ɪn', partOfSpeech: 'n.' },
+      { en: 'team iPhone/Android', zh: 'iPhone/Android阵营', ipa: 'tiːm', partOfSpeech: 'slang' },
+      { en: 'barely', zh: '几乎不，勉强', ipa: 'ˈbeəli', partOfSpeech: 'adv.' },
+      { en: 'you name it', zh: '你说得出的都有', ipa: 'juː neɪm ɪt', partOfSpeech: 'idiom' },
+    ],
+    tips: {
+      en: '"Are you team ___ or team ___?" is a fun, casual way to ask about preferences (not just phones — coffee vs tea, cats vs dogs, etc.). "Ecosystem lock-in" is the feeling of being too invested in one brand to switch. "Insane" in casual speech just means "amazingly good."',
+      zh: 'Are you team ___ or team ___? 是询问偏好的有趣随意方式（不止手机——咖啡vs茶，猫vs狗等）。Ecosystem lock-in 指太深入一个品牌而无法换的感觉。Insane 在口语中就是"超级好"的意思。',
+    },
+  },
+  {
+    id: 'apps-tools',
+    title: { en: 'Useful Apps & Tools', zh: '实用App和工具' },
+    category: 'tech',
+    level: 'beginner',
+    icon: 'AppWindow',
+    sentences: [
+      { en: "What apps do you use the most? I'm always looking for recommendations.", zh: '你最常用什么App？我总是在找推荐。', ipa: 'wɒt æps duː juː juːz ðə məʊst aɪm ˈɔːlweɪz ˈlʊkɪŋ fɔː ˌrekəmenˈdeɪʃənz', tags: ['question', 'recommendation'] },
+      { en: "I couldn't live without my note-taking app. I jot down everything — ideas, to-do lists, random thoughts.", zh: '我离不开我的笔记App，我什么都记——想法、待办清单、随机的想法。', ipa: 'aɪ ˈkʊdənt lɪv wɪˈðaʊt maɪ nəʊt ˈteɪkɪŋ æp aɪ dʒɒt daʊn ˈevriθɪŋ aɪˈdɪəz tə duː lɪsts ˈrændəm θɔːts', tags: ['note-taking', 'essential'] },
+      { en: "I use a language learning app every day. It's amazing how much progress you can make in just 15 minutes a day.", zh: '我每天都用语言学习App，每天仅15分钟能取得的进步真是惊人。', ipa: 'aɪ juːz ə ˈlæŋgwɪdʒ ˈlɜːnɪŋ æp ˈevri deɪ ɪts əˈmeɪzɪŋ haʊ mʌtʃ ˈprəʊgres juː kən meɪk ɪn dʒʌst ˌfɪfˈtiːn ˈmɪnɪts ə deɪ', tags: ['language-learning', 'progress'] },
+      { en: "I've been using a budgeting app to track my spending. It's been a real eye-opener.", zh: '我一直在用一个记账App来追踪支出，真是个让我大开眼界的东西。', ipa: 'aɪv bɪn ˈjuːzɪŋ ə ˈbʌdʒɪtɪŋ æp tə træk maɪ ˈspendɪŋ ɪts bɪn ə rɪəl aɪ ˈəʊpənə', tags: ['budgeting', 'finance'] },
+      { en: "Spotify is probably my most-used app. I have it on pretty much all day.", zh: 'Spotify可能是我用得最多的App了，我几乎全天都开着。', ipa: 'ˈspɒtɪfaɪ ɪz ˈprɒbəbli maɪ məʊst juːzd æp aɪ hæv ɪt ɒn ˈprɪti mʌtʃ ɔːl deɪ', tags: ['spotify', 'music'] },
+      { en: "There's an app for everything these days. Sometimes I think there are too many, honestly.", zh: '现在真的是什么都有App，说实话我有时候觉得太多了。', ipa: 'ðeəz ən æp fɔːr ˈevriθɪŋ ðiːz deɪz ˈsʌmtaɪmz aɪ θɪŋk ðeər ɑː tuː ˈmeni ˈɒnɪstli', tags: ['observation', 'too-many'] },
+      { en: "I've been using a meditation app before bed. It's really helped with my sleep.", zh: '我睡前一直在用一个冥想App，真的帮我改善了睡眠。', ipa: 'aɪv bɪn ˈjuːzɪŋ ə ˌmedɪˈteɪʃən æp bɪˈfɔː bed ɪts ˈrɪəli helpt wɪð maɪ sliːp', tags: ['meditation', 'sleep'] },
+    ],
+    dialogues: [
+      {
+        title: { en: 'Sharing App Recommendations', zh: '分享App推荐' },
+        lines: [
+          { speaker: 'A', en: "Have you used any good productivity apps lately? I feel like I need to get more organized.", zh: '你最近有用什么好的效率App吗？我觉得我需要更有条理些。', ipa: 'hæv juː juːzd ˈeni gʊd ˌprɒdʌkˈtɪvəti æps ˈleɪtli aɪ fiːl laɪk aɪ niːd tə get mɔːr ˈɔːgənaɪzd' },
+          { speaker: 'B', en: "You should check out Notion! It's like a digital workspace — you can customize it for pretty much anything.", zh: '你应该试试Notion！就像一个数字工作空间——几乎可以自定义来做任何事情。', ipa: 'juː ʃʊd tʃek aʊt ˈnəʊʃən ɪts laɪk ə ˈdɪdʒɪtəl ˈwɜːkspeɪs juː kən ˈkʌstəmaɪz ɪt fɔː ˈprɪti mʌtʃ ˈeniθɪŋ' },
+          { speaker: 'A', en: "I've heard of that one! Is it free?", zh: '我听说过！是免费的吗？', ipa: 'aɪv hɜːd əv ðæt wʌn ɪz ɪt friː' },
+          { speaker: 'B', en: "There's a free version that's pretty generous. Give it a try!", zh: '有免费版，功能挺多的。试试看吧！', ipa: 'ðeəz ə friː ˈvɜːʃən ðæts ˈprɪti ˈdʒenərəs gɪv ɪt ə traɪ' },
+        ],
+      },
+    ],
+    vocabulary: [
+      { en: "couldn't live without", zh: '离不开', ipa: 'ˈkʊdənt lɪv wɪˈðaʊt', partOfSpeech: 'phrase' },
+      { en: 'jot down', zh: '快速记下来', ipa: 'dʒɒt daʊn', partOfSpeech: 'phrasal verb' },
+      { en: 'eye-opener', zh: '令人大开眼界的事', ipa: 'aɪ ˈəʊpənə', partOfSpeech: 'n.' },
+      { en: 'give it a try', zh: '试试看', ipa: 'gɪv ɪt ə traɪ', partOfSpeech: 'phrase' },
+      { en: 'pretty generous', zh: '相当慷慨的', ipa: 'ˈprɪti ˈdʒenərəs', partOfSpeech: 'phrase' },
+      { en: 'customize', zh: '自定义', ipa: 'ˈkʌstəmaɪz', partOfSpeech: 'v.' },
+      { en: 'productive / productivity', zh: '高效的 / 效率', ipa: 'prəˈdʌktɪv / ˌprɒdʌkˈtɪvəti', partOfSpeech: 'adj./n.' },
+    ],
+    tips: {
+      en: "'There's an app for that' is a common English saying (originated from Apple). When recommending apps, 'You should check out...' and 'Give it a try!' are friendly, low-pressure phrases. 'Jot down' means to write quickly and informally.",
+      zh: 'There\'s an app for that 是英语中常见的说法（源自Apple）。推荐App时，You should check out... 和 Give it a try! 是友好的低压表达。Jot down 意思是快速随意地记下来。',
+    },
+  },
+  {
+    id: 'ai-trends',
+    title: { en: 'AI & Tech Trends', zh: 'AI和科技趋势' },
+    category: 'tech',
+    level: 'intermediate',
+    icon: 'Bot',
+    sentences: [
+      { en: "Have you tried ChatGPT? It's mind-blowing what AI can do these days.", zh: '你用过ChatGPT吗？现在的AI能做到的事真是让人震惊。', ipa: 'hæv juː traɪd ˌsiː eɪtʃ æt dʒiː piː tiː ɪts maɪnd ˈbləʊɪŋ wɒt ˌeɪ ˈaɪ kən duː ðiːz deɪz', tags: ['chatgpt', 'ai'] },
+      { en: "I use AI tools pretty regularly for work — they save me so much time on repetitive tasks.", zh: '我在工作中经常使用AI工具——在重复性任务上帮我节省了好多时间。', ipa: 'aɪ juːz ˌeɪ ˈaɪ tuːlz ˈprɪti ˈregjʊləli fɔː wɜːk ðeɪ seɪv miː səʊ mʌtʃ taɪm ɒn rɪˈpetətɪv tɑːsks', tags: ['ai', 'work'] },
+      { en: "I'm a little worried about how AI will affect jobs in the next few years, to be honest.", zh: '说实话，我有点担心未来几年AI会如何影响工作岗位。', ipa: 'aɪm ə ˈlɪtəl ˈwʌrid əˈbaʊt haʊ ˌeɪ ˈaɪ wɪl əˈfekt dʒɒbz ɪn ðə nekst fjuː jɪəz tə biː ˈɒnɪst', tags: ['ai', 'jobs', 'concern'] },
+      { en: "AI is kind of a double-edged sword — it has amazing potential, but also real risks.", zh: 'AI有点像一把双刃剑——有着惊人的潜力，但也有真实的风险。', ipa: 'ˌeɪ ˈaɪ ɪz kaɪnd əv ə ˈdʌbəl edʒd sɔːd ɪt həz əˈmeɪzɪŋ pəˈtenʃəl bət ˈɔːlsəʊ rɪəl rɪsks', tags: ['ai', 'balance'] },
+      { en: "I think the key is learning to work WITH AI, not being replaced by it.", zh: '我觉得关键是学会与AI一起工作，而不是被它替代。', ipa: 'aɪ θɪŋk ðə kiː ɪz ˈlɜːnɪŋ tə wɜːk wɪð ˌeɪ ˈaɪ nɒt ˈbiːɪŋ rɪˈpleɪst baɪ ɪt', tags: ['ai', 'adaptation'] },
+      { en: "Virtual reality is getting so much better. I tried a VR headset recently and I was blown away.", zh: '虚拟现实变得越来越好了，我最近试了一个VR头显，被惊艳到了。', ipa: 'ˈvɜːtʃuəl riˈæləti ɪz ˈgetɪŋ səʊ mʌtʃ ˈbetə aɪ traɪd ə viː ɑː ˈhedset ˈriːsəntli ənd aɪ wəz bləʊn əˈweɪ', tags: ['vr', 'technology'] },
+      { en: "What's your take on AI? Do you see it as more of an opportunity or a threat?", zh: '你怎么看AI？你觉得它更多是机遇还是威胁？', ipa: 'wɒts jɔː teɪk ɒn ˌeɪ ˈaɪ duː juː siː ɪt əz mɔːr əv ən ˌɒpəˈtjuːnəti ɔːr ə θret', tags: ['question', 'opinion'] },
+      { en: "Technology moves so fast these days. It's hard to keep up sometimes.", zh: '如今科技发展太快了，有时真的很难跟上。', ipa: 'tekˈnɒlədʒi muːvz səʊ fɑːst ðiːz deɪz ɪts hɑːd tə kiːp ʌp ˈsʌmtaɪmz', tags: ['observation', 'pace'] },
+    ],
+    dialogues: [
+      {
+        title: { en: 'Discussing AI Impact', zh: '讨论AI影响' },
+        lines: [
+          { speaker: 'A', en: "Have you been following all the AI developments lately? It's kind of wild.", zh: '你有关注最近所有这些AI的发展吗？有点疯狂。', ipa: 'hæv juː bɪn ˈfɒləʊɪŋ ɔːl ði ˌeɪ ˈaɪ dɪˈveləpmənts ˈleɪtli ɪts kaɪnd əv waɪld' },
+          { speaker: 'B', en: "I know, right? Every day there's something new. I can barely keep up.", zh: '就是啊！每天都有新东西，我几乎跟不上了。', ipa: 'aɪ nəʊ raɪt ˈevri deɪ ðeəz ˈsʌmθɪŋ njuː aɪ kən ˈbeəli kiːp ʌp' },
+          { speaker: 'A', en: "Do you think it'll eventually replace a lot of jobs?", zh: '你觉得它最终会取代很多工作吗？', ipa: 'duː juː θɪŋk ɪtl ɪˈventʃuəli rɪˈpleɪs ə lɒt əv dʒɒbz' },
+          { speaker: 'B', en: "It'll definitely change them. But I think new jobs will emerge too. That's what always happens with technology.", zh: '肯定会改变它们。但我认为也会出现新的工作，科技向来如此。', ipa: 'ɪtl ˈdefɪnətli tʃeɪndʒ ðəm bət aɪ θɪŋk njuː dʒɒbz wɪl ɪˈmɜːdʒ tuː ðæts wɒt ˈɔːlweɪz ˈhæpənz wɪð tekˈnɒlədʒi' },
+        ],
+      },
+    ],
+    vocabulary: [
+      { en: 'mind-blowing', zh: '令人震惊的', ipa: 'maɪnd ˈbləʊɪŋ', partOfSpeech: 'adj.' },
+      { en: 'double-edged sword', zh: '双刃剑', ipa: 'ˈdʌbəl edʒd sɔːd', partOfSpeech: 'idiom' },
+      { en: "what's your take on...?", zh: '你对……的看法是什么？', ipa: 'wɒts jɔː teɪk ɒn', partOfSpeech: 'phrase' },
+      { en: 'keep up (with)', zh: '跟上（步伐）', ipa: 'kiːp ʌp', partOfSpeech: 'phrasal verb' },
+      { en: 'emerge', zh: '出现', ipa: 'ɪˈmɜːdʒ', partOfSpeech: 'v.' },
+      { en: 'blown away', zh: '被惊艳到', ipa: 'bləʊn əˈweɪ', partOfSpeech: 'phrase' },
+      { en: 'repetitive', zh: '重复的', ipa: 'rɪˈpetətɪv', partOfSpeech: 'adj.' },
+    ],
+    tips: {
+      en: "When discussing controversial tech topics like AI, use phrases like 'What's your take on...?' — it's open-ended and respectful. 'Double-edged sword' is the go-to metaphor for something with both good and bad aspects. 'Mind-blowing' and 'blown away' are great for expressing amazement.",
+      zh: '讨论AI等有争议的科技话题时，用 What\'s your take on...? ——这是开放且尊重的表达。Double-edged sword 是描述有好有坏的事物的首选比喻。Mind-blowing 和 blown away 非常适合表达惊叹。',
+    },
+  },
+];

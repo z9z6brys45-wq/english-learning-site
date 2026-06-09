@@ -1,0 +1,203 @@
+import type { Topic } from '../../types';
+
+export const travelTopics: Topic[] = [
+  {
+    id: 'travel-experiences',
+    title: { en: 'Travel Experiences', zh: '旅行经历' },
+    category: 'travel',
+    level: 'beginner',
+    icon: 'Plane',
+    sentences: [
+      { en: "I've been to about ten countries so far. Each one has taught me something new.", zh: '我目前去过大约十个国家，每个国家都教会了我新东西。', ipa: 'aɪv bɪn tə əˈbaʊt ten ˈkʌntriz səʊ fɑː iːtʃ wʌn həz tɔːt miː ˈsʌmθɪŋ njuː', tags: ['travel', 'experience'] },
+      { en: "The most unforgettable trip I've ever taken was to Japan. The culture, the food — everything blew me away.", zh: '我去过最难忘的旅行是去日本。文化、食物——一切都让我惊艳。', ipa: 'ðə məʊst ˌʌnfəˈgetəbəl trɪp aɪv ˈevə ˈteɪkən wəz tə dʒəˈpæn ðə ˈkʌltʃə ðə fuːd ˈevriθɪŋ bluː miː əˈweɪ', tags: ['japan', 'best-trip'] },
+      { en: "Traveling alone was the best decision I ever made. It forces you out of your comfort zone.", zh: '独自旅行是我做过最好的决定，它迫使你走出舒适区。', ipa: 'ˈtrævəlɪŋ əˈləʊn wəz ðə best dɪˈsɪʒən aɪ ˈevə meɪd ɪt ˈfɔːsɪz juː aʊt əv jɔː ˈkʌmfət zəʊn', tags: ['solo-travel', 'growth'] },
+      { en: "I'm not really a resort person. I prefer backpacking and experiencing the local way of life.", zh: '我不太喜欢度假村，我更喜欢背包旅行，体验当地的生活方式。', ipa: 'aɪm nɒt ˈrɪəli ə rɪˈzɔːt ˈpɜːsən aɪ prɪˈfɜː ˈbækpækɪŋ ənd ɪkˈspɪəriənsɪŋ ðə ˈləʊkəl weɪ əv laɪf', tags: ['backpacking', 'local'] },
+      { en: "If you could go anywhere in the world right now, where would it be?", zh: '如果你现在可以去世界上任何地方，会去哪里？', ipa: 'ɪf juː kʊd gəʊ ˈeniweər ɪn ðə wɜːld raɪt naʊ weə wʊd ɪt biː', tags: ['question', 'dream'] },
+      { en: "The best part about traveling is the people you meet along the way, not the landmarks.", zh: '旅行最好的部分是沿途遇到的人，而不是地标景点。', ipa: 'ðə best pɑːt əˈbaʊt ˈtrævəlɪŋ ɪz ðə ˈpiːpəl juː miːt əˈlɒŋ ðə weɪ nɒt ðə ˈlændmɑːks', tags: ['people', 'philosophy'] },
+      { en: "I got lost in Tokyo once and ended up finding this amazing little ramen shop. Happy accidents!", zh: '有一次我在东京迷路了，结果找到了一家超棒的小拉面店。美好的意外！', ipa: 'aɪ gɒt lɒst ɪn ˈtəʊkiəʊ wʌns ənd ˈendɪd ʌp ˈfaɪndɪŋ ðɪs əˈmeɪzɪŋ ˈlɪtəl ˈrɑːmen ʃɒp ˈhæpi ˈæksɪdənts', tags: ['story', 'happy-accident'] },
+      { en: "Travel has completely changed my perspective on life. I'm much more open-minded now.", zh: '旅行完全改变了我对生活的看法，我现在心态更开放了。', ipa: 'ˈtrævəl həz kəmˈpliːtli tʃeɪndʒd maɪ pəˈspektɪv ɒn laɪf aɪm mʌtʃ mɔːr ˈəʊpən ˈmaɪndɪd naʊ', tags: ['perspective', 'growth'] },
+      { en: "What's the most memorable trip you've ever been on? I love hearing travel stories.", zh: '你最难忘的旅行是哪一次？我喜欢听旅行故事。', ipa: 'wɒts ðə məʊst ˈmemərəbəl trɪp juːv ˈevə bɪn ɒn aɪ lʌv ˈhɪərɪŋ ˈtrævəl ˈstɔːriz', tags: ['question', 'story'] },
+    ],
+    dialogues: [
+      {
+        title: { en: 'Sharing Travel Stories', zh: '分享旅行故事' },
+        lines: [
+          { speaker: 'A', en: "Have you done much traveling?", zh: '你去过很多地方旅行吗？', ipa: 'hæv juː dʌn mʌtʃ ˈtrævəlɪŋ' },
+          { speaker: 'B', en: "A fair bit, yeah. Last year I did a three-week road trip across New Zealand. It was incredible.", zh: '还算不少吧。去年我在新西兰做了一个三周的公路旅行，太震撼了。', ipa: 'ə feə bɪt jeə lɑːst jɪər aɪ dɪd ə θriː wiːk rəʊd trɪp əˈkrɒs njuː ˈziːlənd ɪt wəz ɪnˈkredəbəl' },
+          { speaker: 'A', en: "New Zealand! That's been on my bucket list forever. What was the highlight?", zh: '新西兰！那一直在我的心愿清单上。最大的亮点是什么？', ipa: 'njuː ˈziːlənd ðæts bɪn ɒn maɪ ˈbʌkɪt lɪst fəˈrevə wɒt wəz ðə ˈhaɪlaɪt' },
+          { speaker: 'B', en: "Honestly, just the landscapes. You drive for an hour and the scenery completely changes.", zh: '老实说，就是那里的风景。你开一小时车，景色就完全变了。', ipa: 'ˈɒnɪstli dʒʌst ðə ˈlændskeɪps juː draɪv fɔːr ən aʊər ənd ðə ˈsiːnəri kəmˈpliːtli ˈtʃeɪndʒɪz' },
+        ],
+      },
+    ],
+    vocabulary: [
+      { en: 'blow me away', zh: '令我惊艳/震撼', ipa: 'bləʊ miː əˈweɪ', partOfSpeech: 'idiom' },
+      { en: 'comfort zone', zh: '舒适区', ipa: 'ˈkʌmfət zəʊn', partOfSpeech: 'n.' },
+      { en: 'bucket list', zh: '心愿清单，人生清单', ipa: 'ˈbʌkɪt lɪst', partOfSpeech: 'n.' },
+      { en: 'backpacking', zh: '背包旅行', ipa: 'ˈbækpækɪŋ', partOfSpeech: 'n.' },
+      { en: 'happy accident', zh: '美好的意外', ipa: 'ˈhæpi ˈæksɪdənt', partOfSpeech: 'phrase' },
+      { en: 'open-minded', zh: '心态开放的', ipa: 'ˈəʊpən ˈmaɪndɪd', partOfSpeech: 'adj.' },
+      { en: 'highlight', zh: '最精彩的部分', ipa: 'ˈhaɪlaɪt', partOfSpeech: 'n.' },
+      { en: 'landscape / scenery', zh: '风景', ipa: 'ˈlændskeɪp / ˈsiːnəri', partOfSpeech: 'n.' },
+    ],
+    tips: {
+      en: "Travel stories are excellent conversation material. 'Bucket list' (things you want to do before you 'kick the bucket' = die) is very common. 'What was the highlight?' is a great follow-up question. 'Blow me away' is the ultimate expression of amazement.",
+      zh: '旅行故事是极好的聊天素材。Bucket list（死前想做的事）非常常见。What was the highlight? 是很好的追问。Blow me away 是表达惊叹的终极用语。',
+    },
+  },
+  {
+    id: 'planning-trips',
+    title: { en: 'Planning Trips', zh: '计划旅行' },
+    category: 'travel',
+    level: 'beginner',
+    icon: 'Map',
+    sentences: [
+      { en: "I'm in full-on planning mode for my next trip. I love the anticipation almost as much as the trip itself!", zh: '我正在全力计划下一次旅行，我几乎和旅行本身一样享受期待的过程！', ipa: 'aɪm ɪn fʊl ɒn ˈplænɪŋ məʊd fɔː maɪ nekst trɪp aɪ lʌv ði ænˌtɪsɪˈpeɪʃən ˈɔːlməʊst əz mʌtʃ əz ðə trɪp ɪtˈself', tags: ['planning', 'anticipation'] },
+      { en: "I like to have a rough itinerary, but I leave plenty of room for spontaneity.", zh: '我喜欢有一个大概的行程，但留出很多即兴发挥的空间。', ipa: 'aɪ laɪk tə həv ə rʌf aɪˈtɪnərəri bət aɪ liːv ˈplenti əv ruːm fɔː ˌspɒntəˈneɪəti', tags: ['itinerary', 'flexible'] },
+      { en: "I usually plan my trips around food. I pick restaurants first and then figure out everything else!", zh: '我通常围绕食物来计划旅行，先选好餐厅，再安排其他一切！', ipa: 'aɪ ˈjuːʒuəli plæn maɪ trɪps əˈraʊnd fuːd aɪ pɪk ˈrestərɒnts fɜːst ənd ðen ˈfɪgər aʊt ˈevriθɪŋ els', tags: ['food', 'planning'] },
+      { en: "Booking flights six months in advance saves you a ton of money.", zh: '提前六个月订机票能省很多钱。', ipa: 'ˈbʊkɪŋ flaɪts sɪks mʌnθs ɪn ədˈvɑːns seɪvz juː ə tʌn əv ˈmʌni', tags: ['flights', 'money-saving'] },
+      { en: "I'm not a big planner — I just book the flight and figure it out when I get there.", zh: '我不是个爱做计划的人——就订个机票，到了再说。', ipa: 'aɪm nɒt ə bɪg ˈplænə aɪ dʒʌst bʊk ðə flaɪt ənd ˈfɪgər ɪt aʊt wen aɪ get ðeə', tags: ['spontaneous', 'casual'] },
+      { en: "What's your travel style? Are you a planner or do you just go with the flow?", zh: '你的旅行风格是什么？你是计划型还是随遇而安型？', ipa: 'wɒts jɔː ˈtrævəl staɪl ɑː juː ə ˈplænər ɔː duː juː dʒʌst gəʊ wɪð ðə fləʊ', tags: ['question', 'style'] },
+      { en: "I've been saving up for a trip to Europe. Fingers crossed I can make it happen next year!", zh: '我一直在为去欧洲旅行攒钱，祈祷明年能成行！', ipa: 'aɪv bɪn ˈseɪvɪŋ ʌp fɔːr ə trɪp tə ˈjʊərəp ˈfɪŋgəz krɒst aɪ kən meɪk ɪt ˈhæpən nekst jɪə', tags: ['saving', 'future-plans'] },
+      { en: "I've been doing a ton of research — watching YouTube videos, reading blogs, the works.", zh: '我做了很多攻略——看YouTube视频，读博客，全都做了。', ipa: 'aɪv bɪn ˈduːɪŋ ə tʌn əv rɪˈsɜːtʃ ˈwɒtʃɪŋ ˈjuːtjuːb ˈvɪdiəʊz ˈriːdɪŋ blɒgz ðə wɜːks', tags: ['research', 'preparation'] },
+    ],
+    dialogues: [
+      {
+        title: { en: 'Planning a Trip Together', zh: '一起计划旅行' },
+        lines: [
+          { speaker: 'A', en: "So, have you thought about where you want to go for our holiday?", zh: '所以，你想过我们的假期要去哪了吗？', ipa: 'səʊ hæv juː θɔːt əˈbaʊt weə juː wɒnt tə gəʊ fɔːr aʊə ˈhɒlədeɪ' },
+          { speaker: 'B', en: "I've narrowed it down to either Thailand or Vietnam. Both have amazing food and beautiful beaches.", zh: '我缩小到了泰国或越南，两个都有很棒的食物和美丽的海滩。', ipa: 'aɪv ˈnærəʊd ɪt daʊn tə ˈaɪðə ˈtaɪlænd ɔː ˌvjetˈnæm bəʊθ hæv əˈmeɪzɪŋ fuːd ənd ˈbjuːtɪfəl ˈbiːtʃɪz' },
+          { speaker: 'A', en: "Let's do Vietnam! I've heard the street food in Hanoi is out of this world.", zh: '我们去越南吧！我听人说河内的街头小吃好吃得不得了。', ipa: 'lets duː ˌvjetˈnæm aɪv hɜːd ðə striːt fuːd ɪn hæˈnɔɪ ɪz aʊt əv ðɪs wɜːld' },
+        ],
+      },
+    ],
+    vocabulary: [
+      { en: 'rough itinerary', zh: '大概的行程', ipa: 'rʌf aɪˈtɪnərəri', partOfSpeech: 'n.' },
+      { en: 'go with the flow', zh: '随大流，顺其自然', ipa: 'gəʊ wɪð ðə fləʊ', partOfSpeech: 'idiom' },
+      { en: 'save up', zh: '攒钱', ipa: 'seɪv ʌp', partOfSpeech: 'phrasal verb' },
+      { en: 'narrow down', zh: '缩小范围', ipa: 'ˈnærəʊ daʊn', partOfSpeech: 'phrasal verb' },
+      { en: 'out of this world', zh: '好吃/好得不得了', ipa: 'aʊt əv ðɪs wɜːld', partOfSpeech: 'idiom' },
+      { en: 'anticipation', zh: '期待', ipa: 'ænˌtɪsɪˈpeɪʃən', partOfSpeech: 'n.' },
+      { en: 'the works', zh: '全套，全都做了', ipa: 'ðə wɜːks', partOfSpeech: 'idiom' },
+    ],
+    tips: {
+      en: "Two travel personality types: planners vs. 'go with the flow' types. 'I've narrowed it down to...' is great when you have a shortlist. 'Out of this world' is a very enthusiastic way to describe amazing food or experiences.",
+      zh: '两种旅行人格：计划型 vs. 随遇而安型。I\'ve narrowed it down to... 适合在你有了候选名单时使用。Out of this world 是描述食物或体验超级棒的热烈方式。',
+    },
+  },
+  {
+    id: 'transportation',
+    title: { en: 'Transportation', zh: '交通出行' },
+    category: 'travel',
+    level: 'beginner',
+    icon: 'Bus',
+    sentences: [
+      { en: "I usually prefer taking the train over flying — it's way more relaxing.", zh: '比起坐飞机，我通常更喜欢坐火车——放松多了。', ipa: 'aɪ ˈjuːʒuəli prɪˈfɜː ˈteɪkɪŋ ðə treɪn ˈəʊvə ˈflaɪɪŋ ɪts weɪ mɔː rɪˈlæksɪŋ', tags: ['train', 'preference'] },
+      { en: "Getting around in big cities is so much easier with ride-sharing apps.", zh: '有了打车软件，在大城市里出行方便太多了。', ipa: 'ˈgetɪŋ əˈraʊnd ɪn bɪg ˈsɪtiz ɪz səʊ mʌtʃ ˈiːziə wɪð raɪd ˈʃeərɪŋ æps', tags: ['ride-sharing', 'convenience'] },
+      { en: "I missed my connecting flight once and had to sleep at the airport. Not an experience I'd recommend!", zh: '我有一次错过了转机航班，不得不在机场过夜。不是我会推荐的体验！', ipa: 'aɪ mɪst maɪ kəˈnektɪŋ flaɪt wʌns ənd həd tə sliːp ət ði ˈeəpɔːt nɒt ən ɪkˈspɪəriəns aɪd ˌrekəˈmend', tags: ['flight', 'story'] },
+      { en: "Public transport here is actually really good compared to other places I've been.", zh: '这里的公共交通其实比起我去过的其他地方真的很好。', ipa: 'ˈpʌblɪk ˈtrænspɔːt hɪər ɪz ˈæktʃuəli ˈrɪəli gʊd kəmˈpeəd tə ˈʌðə pleɪsɪz aɪv bɪn', tags: ['public-transport', 'comparison'] },
+      { en: "How do you usually get around the city? I'm still figuring out the bus system.", zh: '你通常怎么在城里出行？我还在摸索公交系统。', ipa: 'haʊ duː juː ˈjuːʒuəli get əˈraʊnd ðə ˈsɪti aɪm stɪl ˈfɪgərɪŋ aʊt ðə bʌs ˈsɪstəm', tags: ['question', 'local'] },
+      { en: "I rented a scooter when I was in Bali — best decision ever. So much freedom!", zh: '我在巴厘岛租了一辆摩托车——最好的决定，太自由了！', ipa: 'aɪ ˈrentɪd ə ˈskuːtə wen aɪ wəz ɪn ˈbɑːli best dɪˈsɪʒən ˈevə səʊ mʌtʃ ˈfriːdəm', tags: ['scooter', 'rental'] },
+      { en: "The subway here is so efficient. I wish every city had a system like this.", zh: '这里的地铁太高效了，我希望每个城市都有这样的系统。', ipa: 'ðə ˈsʌbweɪ hɪər ɪz səʊ ɪˈfɪʃənt aɪ wɪʃ ˈevri ˈsɪti həd ə ˈsɪstəm laɪk ðɪs', tags: ['subway', 'praise'] },
+    ],
+    dialogues: [
+      {
+        title: { en: 'Navigating Transportation', zh: '出行交通' },
+        lines: [
+          { speaker: 'A', en: "Excuse me, does this bus go to the city center?", zh: '打扰一下，这辆公交车去市中心吗？', ipa: 'ɪkˈskjuːz miː dʌz ðɪs bʌs gəʊ tə ðə ˈsɪti ˈsentə' },
+          { speaker: 'B', en: "Yes, it does. You'll want to get off at the third stop.", zh: '是的，去的。你应该在第三站下车。', ipa: 'jes ɪt dʌz juːl wɒnt tə get ɒf ət ðə θɜːd stɒp' },
+          { speaker: 'A', en: "Thank you so much! Do I need exact change for the fare?", zh: '太谢谢了！车费需要正好零钱吗？', ipa: 'θæŋk juː səʊ mʌtʃ duː aɪ niːd ɪgˈzækt tʃeɪndʒ fɔː ðə feə' },
+        ],
+      },
+    ],
+    vocabulary: [
+      { en: 'get around', zh: '出行，到处转转', ipa: 'get əˈraʊnd', partOfSpeech: 'phrasal verb' },
+      { en: 'ride-sharing', zh: '打车软件，拼车', ipa: 'raɪd ˈʃeərɪŋ', partOfSpeech: 'n.' },
+      { en: 'connecting flight', zh: '转机航班', ipa: 'kəˈnektɪŋ flaɪt', partOfSpeech: 'n.' },
+      { en: 'public transport', zh: '公共交通', ipa: 'ˈpʌblɪk ˈtrænspɔːt', partOfSpeech: 'n.' },
+      { en: 'efficient', zh: '高效的', ipa: 'ɪˈfɪʃənt', partOfSpeech: 'adj.' },
+      { en: 'exact change', zh: '正好零钱', ipa: 'ɪgˈzækt tʃeɪndʒ', partOfSpeech: 'n.' },
+      { en: 'fare', zh: '车费', ipa: 'feə', partOfSpeech: 'n.' },
+    ],
+    tips: {
+      en: "'Get around' is the most useful phrasal verb for transportation: 'How do you get around?' 'It's easy to get around by subway.' 'Ride-sharing' is the generic term for Uber/Lyft/etc. — saying 'Uber' in countries where it's not used can be confusing.",
+      zh: 'Get around 是关于交通最有用的短语动词：How do you get around? 和 It\'s easy to get around by subway。Ride-sharing 是Uber/Lyft等的通用说法——在不使用Uber的国家说Uber可能会造成困惑。',
+    },
+  },
+  {
+    id: 'hotels',
+    title: { en: 'Hotels & Accommodation', zh: '住宿' },
+    category: 'travel',
+    level: 'beginner',
+    icon: 'Building',
+    sentences: [
+      { en: "I usually stay in hostels when I travel — they're cheap and you meet so many interesting people.", zh: '我旅行时通常住青旅——便宜而且能遇到很多有趣的人。', ipa: 'aɪ ˈjuːʒuəli steɪ ɪn ˈhɒstəlz wen aɪ ˈtrævəl ðeə tʃiːp ənd juː miːt səʊ ˈmeni ˈɪntrɪstɪŋ ˈpiːpəl', tags: ['hostel', 'budget'] },
+      { en: "I booked an Airbnb for my last trip. It was nice having a kitchen to cook in.", zh: '上次旅行我订了Airbnb，有个厨房可以做饭真好。', ipa: 'aɪ bʊkt ən ˈeəbiːenbiː fɔː maɪ lɑːst trɪp ɪt wəz naɪs ˈhævɪŋ ə ˈkɪtʃɪn tə kʊk ɪn', tags: ['airbnb', 'amenities'] },
+      { en: "The hotel had a stunning rooftop pool with a view of the whole city.", zh: '酒店有一个绝美的屋顶泳池，能看到整个城市。', ipa: 'ðə həʊˈtel həd ə ˈstʌnɪŋ ˈrɒftɒp puːl wɪð ə vjuː əv ðə həʊl ˈsɪti', tags: ['hotel', 'luxury'] },
+      { en: "I always check the reviews before booking. You can learn a lot from other travelers' experiences.", zh: '我订酒店前一定看评价，从其他旅客的经验中能了解到很多。', ipa: 'aɪ ˈɔːlweɪz tʃek ðə rɪˈvjuːz bɪˈfɔː ˈbʊkɪŋ juː kən lɜːn ə lɒt frəm ˈʌðə ˈtrævələz ɪkˈspɪəriənsɪz', tags: ['reviews', 'advice'] },
+      { en: "I had a terrible experience with a hotel once — the photos looked nothing like the actual room.", zh: '我有一次酒店经历很糟糕——照片和实际房间完全不像。', ipa: 'aɪ həd ə ˈterəbəl ɪkˈspɪəriəns wɪð ə həʊˈtel wʌns ðə ˈfəʊtəʊz lʊkt ˈnʌθɪŋ laɪk ði ˈæktʃuəl ruːm', tags: ['bad-experience', 'warning'] },
+      { en: "Location is everything. I'd rather pay a bit more and be close to the action.", zh: '位置就是一切，我宁愿多付一点，靠近热闹的地方。', ipa: 'ləʊˈkeɪʃən ɪz ˈevriθɪŋ aɪd ˈrɑːðə peɪ ə bɪt mɔːr ənd biː kləʊs tə ði ˈækʃən', tags: ['location', 'preference'] },
+      { en: "What's your go-to for accommodation when you travel? Hotels, hostels, or Airbnb?", zh: '你旅行时首选什么住宿？酒店、青旅还是Airbnb？', ipa: 'wɒts jɔː gəʊ tuː fɔːr əˌkɒməˈdeɪʃən wen juː ˈtrævəl həʊˈtelz ˈhɒstəlz ɔːr ˈeəbiːenbiː', tags: ['question', 'accommodation'] },
+    ],
+    dialogues: [
+      {
+        title: { en: 'Checking into a Hotel', zh: '酒店入住' },
+        lines: [
+          { speaker: 'A', en: "Hi, I have a reservation under the name Chen.", zh: '你好，我以Chen的名字预订了房间。', ipa: 'haɪ aɪ həv ə ˌrezəˈveɪʃən ˈʌndə ðə neɪm tʃen' },
+          { speaker: 'B', en: "Let me pull that up. Yes, a double room for three nights, is that correct?", zh: '我查一下。是的，一间双人房住三晚，对吗？', ipa: 'let miː pʊl ðæt ʌp jes ə ˈdʌbəl ruːm fɔː θriː naɪts ɪz ðæt kəˈrekt' },
+          { speaker: 'A', en: "That's right. Also, what time is checkout?", zh: '对的。还有，退房是什么时候？', ipa: 'ðæts raɪt ˈɔːlsəʊ wɒt taɪm ɪz ˈtʃekaʊt' },
+        ],
+      },
+    ],
+    vocabulary: [
+      { en: 'hostel', zh: '青年旅舍', ipa: 'ˈhɒstəl', partOfSpeech: 'n.' },
+      { en: 'check-in / checkout', zh: '入住 / 退房', ipa: 'tʃek ɪn / ˈtʃekaʊt', partOfSpeech: 'n./v.' },
+      { en: 'pull up (a reservation)', zh: '调出（预订信息）', ipa: 'pʊl ʌp', partOfSpeech: 'phrasal verb' },
+      { en: 'amenities', zh: '设施，便利设施', ipa: 'əˈmiːnətiz', partOfSpeech: 'n.' },
+      { en: 'close to the action', zh: '靠近热闹的地方', ipa: 'kləʊs tə ði ˈækʃən', partOfSpeech: 'phrase' },
+      { en: 'under the name', zh: '以……的名字', ipa: 'ˈʌndə ðə neɪm', partOfSpeech: 'phrase' },
+    ],
+    tips: {
+      en: "At hotels, 'I have a reservation under [name]' is the standard check-in phrase. 'What time is checkout?' is the most common question. 'Amenities' covers everything from WiFi to gym to pool — 'What amenities do you have?' is a useful question.",
+      zh: '在酒店，I have a reservation under [name] 是标准入住用语。What time is checkout? 是最常见的问题。Amenities 涵盖了从WiFi到健身房到泳池的一切——What amenities do you have? 是个很有用的问题。',
+    },
+  },
+  {
+    id: 'local-culture',
+    title: { en: 'Local Culture & Customs', zh: '当地文化习俗' },
+    category: 'travel',
+    level: 'intermediate',
+    icon: 'Landmark',
+    sentences: [
+      { en: "I always try to learn a few basic phrases in the local language before visiting a new country.", zh: '去新国家之前，我总是尽量学几句当地语言的基本用语。', ipa: 'aɪ ˈɔːlweɪz traɪ tə lɜːn ə fjuː ˈbeɪsɪk ˈfreɪzɪz ɪn ðə ˈləʊkəl ˈlæŋgwɪdʒ bɪˈfɔː ˈvɪzɪtɪŋ ə njuː ˈkʌntri', tags: ['language', 'respect'] },
+      { en: "Experiencing the local culture is the whole point of traveling, in my opinion.", zh: '在我看来，体验当地文化是旅行的全部意义。', ipa: 'ɪkˈspɪəriənsɪŋ ðə ˈləʊkəl ˈkʌltʃər ɪz ðə həʊl pɔɪnt əv ˈtrævəlɪŋ ɪn maɪ əˈpɪnjən', tags: ['culture', 'philosophy'] },
+      { en: "I made a cultural faux pas in Japan — I forgot to take off my shoes before entering a temple.", zh: '我在日本犯了个文化错误——进寺庙前忘了脱鞋。', ipa: 'aɪ meɪd ə ˈkʌltʃərəl fəʊ pɑː ɪn dʒəˈpæn aɪ fəˈgɒt tə teɪk ɒf maɪ ʃuːz bɪˈfɔːr ˈentərɪŋ ə ˈtempəl', tags: ['mistake', 'japan'] },
+      { en: "The best way to understand a culture is through its food. Eating with locals is always an eye-opener.", zh: '了解一种文化最好的方式就是通过食物，和当地人一起吃饭总是让人大开眼界。', ipa: 'ðə best weɪ tə ˌʌndəˈstænd ə ˈkʌltʃə ɪz θruː ɪts fuːd ˈiːtɪŋ wɪð ˈləʊkəlz ɪz ˈɔːlweɪz ən aɪ ˈəʊpənə', tags: ['food', 'culture'] },
+      { en: "I love learning about the history and traditions of the places I visit. It adds so much depth.", zh: '我喜欢了解我所到之处的历史和传统，这增加了太多的深度。', ipa: 'aɪ lʌv ˈlɜːnɪŋ əˈbaʊt ðə ˈhɪstəri ənd trəˈdɪʃənz əv ðə ˈpleɪsɪz aɪ ˈvɪzɪt ɪt ædz səʊ mʌtʃ depθ', tags: ['history', 'learning'] },
+      { en: "Have you ever experienced culture shock? I had a pretty intense one when I first moved abroad.", zh: '你体验过文化冲击吗？我刚出国的时候经历了一次挺强烈的。', ipa: 'hæv juː ˈevər ɪkˈspɪəriənst ˈkʌltʃə ʃɒk aɪ həd ə ˈprɪti ɪnˈtens wʌn wen aɪ fɜːst muːvd əˈbrɔːd', tags: ['culture-shock', 'question'] },
+      { en: "I think it's important to be respectful of local customs, even if they seem strange at first.", zh: '我觉得尊重当地习俗很重要，即使一开始觉得奇怪。', ipa: 'aɪ θɪŋk ɪts ɪmˈpɔːtənt tə biː rɪˈspektfəl əv ˈləʊkəl ˈkʌstəmz ˈiːvən ɪf ðeɪ siːm streɪndʒ ət fɜːst', tags: ['respect', 'customs'] },
+    ],
+    dialogues: [
+      {
+        title: { en: 'Discussing Culture Shock', zh: '讨论文化冲击' },
+        lines: [
+          { speaker: 'A', en: "What was the biggest culture shock for you when you moved here?", zh: '你搬到这里时最大的文化冲击是什么？', ipa: 'wɒt wəz ðə ˈbɪgɪst ˈkʌltʃə ʃɒk fɔː juː wen juː muːvd hɪə' },
+          { speaker: 'B', en: "Probably how casual people are. In China, there's more formality in how you address people.", zh: '大概是人们有多随意。在中国，称呼别人有更多规矩。', ipa: 'ˈprɒbəbli haʊ ˈkæʒuəl ˈpiːpəl ɑːr ɪn ˈtʃaɪnə ðeəz mɔː fɔːˈmæləti ɪn haʊ juː əˈdres ˈpiːpəl' },
+          { speaker: 'A', en: "That's interesting! I never thought about that. Any other differences?", zh: '有意思！我从来没想过这点。还有其他不同吗？', ipa: 'ðæts ˈɪntrɪstɪŋ aɪ ˈnevə θɔːt əˈbaʊt ðæt ˈeni ˈʌðə ˈdɪfrənsɪz' },
+        ],
+      },
+    ],
+    vocabulary: [
+      { en: 'cultural faux pas', zh: '文化失礼', ipa: 'ˈkʌltʃərəl fəʊ pɑː', partOfSpeech: 'n.' },
+      { en: 'culture shock', zh: '文化冲击', ipa: 'ˈkʌltʃə ʃɒk', partOfSpeech: 'n.' },
+      { en: 'the whole point', zh: '核心意义，全部意义', ipa: 'ðə həʊl pɔɪnt', partOfSpeech: 'phrase' },
+      { en: 'eye-opener', zh: '令人大开眼界的事', ipa: 'aɪ ˈəʊpənə', partOfSpeech: 'n.' },
+      { en: 'formality', zh: '正式性，礼仪规矩', ipa: 'fɔːˈmæləti', partOfSpeech: 'n.' },
+      { en: 'respectful', zh: '尊重的', ipa: 'rɪˈspektfəl', partOfSpeech: 'adj.' },
+      { en: 'customs', zh: '习俗', ipa: 'ˈkʌstəmz', partOfSpeech: 'n.' },
+    ],
+    tips: {
+      en: "'Culture shock' is a universally understood concept. 'Cultural faux pas' (pronounced 'fo pah') is the perfect phrase for describing a cultural mistake — it's French, but commonly used in English. 'The whole point of...' is great for emphasizing what you think is the essence of something.",
+      zh: 'Culture shock 是一个普遍理解的概念。Cultural faux pas（发音为fo pah）是描述文化错误的完美短语——这是法语词，但英语中常用。The whole point of... 非常适合强调你认为某事的核心意义。',
+    },
+  },
+];

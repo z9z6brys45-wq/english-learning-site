@@ -1,0 +1,166 @@
+import type { Topic } from '../../types';
+
+export const fashionTopics: Topic[] = [
+  {
+    id: 'clothing-style',
+    title: { en: 'Clothing & Personal Style', zh: '穿搭风格' },
+    category: 'fashion',
+    level: 'beginner',
+    icon: 'Shirt',
+    sentences: [
+      { en: "My style is pretty casual — jeans and a T-shirt is my go-to outfit.", zh: '我的风格比较休闲——牛仔裤加T恤是我的标配。', ipa: 'maɪ staɪl ɪz ˈprɪti ˈkæʒuəl dʒiːnz ənd ə ˈtiːʃɜːt ɪz maɪ gəʊ tuː ˈaʊtfɪt', tags: ['style', 'casual'] },
+      { en: "I like to dress comfortably but still look put-together.", zh: '我喜欢穿得舒服但看起来还是得体的。', ipa: 'aɪ laɪk tə dres ˈkʌmftəbli bət stɪl lʊk pʊt təˈgeðə', tags: ['style', 'comfort'] },
+      { en: "I'm not really into fast fashion. I prefer investing in quality pieces that last.", zh: '我不太喜欢快时尚，我更喜欢投资质量好、能穿得久的单品。', ipa: 'aɪm nɒt ˈrɪəli ˈɪntə fɑːst ˈfæʃən aɪ prɪˈfɜːr ɪnˈvestɪŋ ɪn ˈkwɒləti ˈpiːsɪz ðæt lɑːst', tags: ['quality', 'ethical'] },
+      { en: "That jacket looks great on you! Where did you get it?", zh: '那件夹克穿在你身上真好看！你在哪买的？', ipa: 'ðæt ˈdʒækɪt lʊks greɪt ɒn juː weə dɪd juː get ɪt', tags: ['compliment', 'question'] },
+      { en: "I have way too many clothes, but I probably only wear 20% of them.", zh: '我衣服太多了，但可能只穿了其中20%。', ipa: 'aɪ həv weɪ tuː ˈmeni kləʊðz bət aɪ ˈprɒbəbli ˈəʊnli weə ˈtwenti pəˈsent əv ðəm', tags: ['honest', 'wardrobe'] },
+      { en: "I'm trying to build a capsule wardrobe — versatile pieces that all go together.", zh: '我在尝试建立一个胶囊衣橱——百搭的单品都能相互搭配。', ipa: 'aɪm ˈtraɪɪŋ tə bɪld ə ˈkæpsjuːl ˈwɔːdrəʊb ˈvɜːsətaɪl ˈpiːsɪz ðæt ɔːl gəʊ təˈgeðə', tags: ['capsule-wardrobe', 'minimalism'] },
+      { en: "What's your go-to outfit for a first date? Something that says 'I tried but not too hard'?", zh: '你第一次约会的标配穿搭是什么？那种"我努力了但没太努力"的感觉？', ipa: 'wɒts jɔː gəʊ tuː ˈaʊtfɪt fɔːr ə fɜːst deɪt ˈsʌmθɪŋ ðæt sez aɪ traɪd bət nɒt tuː hɑːd', tags: ['question', 'dating'] },
+      { en: "I love layering — it's the easiest way to make a simple outfit look more interesting.", zh: '我喜欢叠穿——让简单的穿搭看起来更有趣的最简单方式。', ipa: 'aɪ lʌv ˈleɪərɪŋ ɪts ði ˈiːziɪst weɪ tə meɪk ə ˈsɪmpəl ˈaʊtfɪt lʊk mɔːr ˈɪntrɪstɪŋ', tags: ['layering', 'tip'] },
+      { en: "Comfort is key for me. If I'm not comfortable, I can't enjoy myself.", zh: '对我来说舒适是关键。如果我不舒服，就没法享受。', ipa: 'ˈkʌmfət ɪz kiː fɔː miː ɪf aɪm nɒt ˈkʌmftəbəl aɪ kɑːnt ɪnˈdʒɔɪ maɪˈself', tags: ['comfort', 'priority'] },
+      { en: "Honestly, I wish I had a better fashion sense. I just grab whatever is clean.", zh: '说实话，我希望自己有时尚感一些。我就是随便抓一件干净的衣服穿。', ipa: 'ˈɒnɪstli aɪ wɪʃ aɪ həd ə ˈbetə ˈfæʃən sens aɪ dʒʌst græb wɒˈtevər ɪz kliːn', tags: ['self-deprecating', 'honest'] },
+    ],
+    dialogues: [
+      {
+        title: { en: 'Complimenting Someone\'s Outfit', zh: '夸奖别人的穿搭' },
+        lines: [
+          { speaker: 'A', en: "I love your dress! The color really suits you.", zh: '我喜欢你的裙子！这个颜色很适合你。', ipa: 'aɪ lʌv jɔː dres ðə ˈkʌlə ˈrɪəli suːts juː' },
+          { speaker: 'B', en: "Thank you so much! I got it from a thrift store, actually. Can you believe it?", zh: '太谢谢了！其实是我从二手店淘的，你敢信吗？', ipa: 'θæŋk juː səʊ mʌtʃ aɪ gɒt ɪt frəm ə θrɪft stɔːr ˈæktʃuəli kæn juː bɪˈliːv ɪt' },
+          { speaker: 'A', en: "No way! What a find. You have a great eye for fashion.", zh: '不会吧！淘到宝了。你对时尚很有眼光。', ipa: 'nəʊ weɪ wɒt ə faɪnd juː həv ə greɪt aɪ fɔː ˈfæʃən' },
+        ],
+      },
+    ],
+    vocabulary: [
+      { en: 'go-to outfit', zh: '标配穿搭，最喜欢的穿搭', ipa: 'gəʊ tuː ˈaʊtfɪt', partOfSpeech: 'phrase' },
+      { en: 'put-together', zh: '得体的，精心打扮的', ipa: 'pʊt təˈgeðə', partOfSpeech: 'adj.' },
+      { en: 'capsule wardrobe', zh: '胶囊衣橱（少量百搭单品）', ipa: 'ˈkæpsjuːl ˈwɔːdrəʊb', partOfSpeech: 'n.' },
+      { en: 'fast fashion', zh: '快时尚', ipa: 'fɑːst ˈfæʃən', partOfSpeech: 'n.' },
+      { en: 'suit (someone)', zh: '适合（某人）', ipa: 'suːt', partOfSpeech: 'v.' },
+      { en: 'layering', zh: '叠穿', ipa: 'ˈleɪərɪŋ', partOfSpeech: 'n.' },
+      { en: 'versatile', zh: '百搭的，多功能的', ipa: 'ˈvɜːsətaɪl', partOfSpeech: 'adj.' },
+      { en: 'fashion sense', zh: '时尚感', ipa: 'ˈfæʃən sens', partOfSpeech: 'n.' },
+    ],
+    tips: {
+      en: "Complimenting someone's outfit is a great conversation starter. 'That [item] looks great on you!' or 'I love your [item] — where did you get it?' are both perfectly natural. 'Go-to' is a very useful phrase for anything you reach for most often.",
+      zh: '夸奖别人的穿搭是很好的聊天切入点。That [item] looks great on you! 或 I love your [item] — where did you get it? 都很自然。Go-to 是一个非常实用的表达，指你最常选用的东西。',
+    },
+  },
+  {
+    id: 'makeup-beauty',
+    title: { en: 'Makeup & Skincare', zh: '化妆护肤' },
+    category: 'fashion',
+    level: 'intermediate',
+    icon: 'Sparkles',
+    sentences: [
+      { en: "I keep my makeup pretty minimal — just some foundation and mascara for everyday.", zh: '我平时化妆很淡——就涂点粉底和睫毛膏。', ipa: 'aɪ kiːp maɪ ˈmeɪkʌp ˈprɪti ˈmɪnɪməl dʒʌst səm faʊnˈdeɪʃən ənd mæˈskɑːrə fɔːr ˈevrideɪ', tags: ['makeup', 'minimal'] },
+      { en: "I'm really into Korean skincare. The 10-step routine is a lot, but my skin has never looked better.", zh: '我很喜欢韩式护肤，10步流程很繁琐，但我的皮肤从未这么好过。', ipa: 'aɪm ˈrɪəli ˈɪntə kəˈriːən ˈskɪnkeə ðə ten step ruːˈtiːn ɪz ə lɒt bət maɪ skɪn həz ˈnevə lʊkt ˈbetə', tags: ['skincare', 'k-beauty'] },
+      { en: "Sunscreen is non-negotiable for me — rain or shine, I never skip it.", zh: '防晒对我来说没有商量余地——无论晴雨，我从不会不涂。', ipa: 'ˈsʌnskriːn ɪz nɒn nɪˈgəʊʃəbəl fɔː miː reɪn ɔː ʃaɪn aɪ ˈnevə skɪp ɪt', tags: ['sunscreen', 'skincare'] },
+      { en: "I love experimenting with different eyeshadow looks. It's like art for your face!", zh: '我喜欢尝试不同的眼影妆容，就像脸上的艺术！', ipa: 'aɪ lʌv ɪkˈsperɪmentɪŋ wɪð ˈdɪfrənt ˈaɪʃædəʊ lʊks ɪts laɪk ɑːt fɔː jɔː feɪs', tags: ['makeup', 'experiment'] },
+      { en: "The secret to good makeup is good skincare. You can't build a house on a bad foundation.", zh: '好妆容的秘诀是好护肤，你不能在坏地基上盖房子。', ipa: 'ðə ˈsiːkrɪt tə gʊd ˈmeɪkʌp ɪz gʊd ˈskɪnkeə juː kɑːnt bɪld ə haʊs ɒn ə bæd faʊnˈdeɪʃən', tags: ['advice', 'skincare'] },
+      { en: "I'm not great at doing my own makeup, to be honest. I usually just watch tutorials on YouTube.", zh: '说实话，我不太会给自己化妆，我通常就看YouTube教程。', ipa: 'aɪm nɒt greɪt ət ˈduːɪŋ maɪ əʊn ˈmeɪkʌp tə biː ˈɒnɪst aɪ ˈjuːʒuəli dʒʌst wɒtʃ tjuːˈtɔːriəlz ɒn ˈjuːtjuːb', tags: ['beginner', 'honest'] },
+      { en: "What's your holy grail skincare product? I'm always looking for recommendations.", zh: '你的护肤"圣杯"产品是什么？我总是在找推荐。', ipa: 'wɒts jɔː ˈhəʊli greɪl ˈskɪnkeə ˈprɒdʌkt aɪm ˈɔːlweɪz ˈlʊkɪŋ fɔː ˌrekəmenˈdeɪʃənz', tags: ['question', 'recommendation'] },
+      { en: "I've been trying to switch to cruelty-free beauty products. It's easier than I thought.", zh: '我一直在尝试转用零残忍的美妆产品，比我想象的容易。', ipa: 'aɪv bɪn ˈtraɪɪŋ tə swɪtʃ tə ˈkruːəlti friː ˈbjuːti ˈprɒdʌkts ɪts ˈiːziə ðæn aɪ θɔːt', tags: ['ethical', 'beauty'] },
+    ],
+    dialogues: [
+      {
+        title: { en: 'Sharing Skincare Tips', zh: '分享护肤技巧' },
+        lines: [
+          { speaker: 'A', en: "Your skin looks amazing! What's your secret?", zh: '你的皮肤看起来太好了！有什么秘诀？', ipa: 'jɔː skɪn lʊks əˈmeɪzɪŋ wɒts jɔː ˈsiːkrɪt' },
+          { speaker: 'B', en: "Honestly? Drinking tons of water and never sleeping with makeup on.", zh: '说实话？喝大量的水，以及永远不带着妆睡觉。', ipa: 'ˈɒnɪstli ˈdrɪŋkɪŋ tʌnz əv ˈwɔːtər ənd ˈnevə ˈsliːpɪŋ wɪð ˈmeɪkʌp ɒn' },
+          { speaker: 'A', en: "The basics really do make a difference, don't they? I need to be better about the water thing.", zh: '基本功真的很重要啊。我得在喝水方面做得更好一点。', ipa: 'ðə ˈbeɪsɪks ˈrɪəli duː meɪk ə ˈdɪfrəns dəʊnt ðeɪ aɪ niːd tə biː ˈbetər əˈbaʊt ðə ˈwɔːtə θɪŋ' },
+        ],
+      },
+    ],
+    vocabulary: [
+      { en: 'minimal makeup', zh: '淡妆', ipa: 'ˈmɪnɪməl ˈmeɪkʌp', partOfSpeech: 'n.' },
+      { en: 'skincare routine', zh: '护肤流程', ipa: 'ˈskɪnkeə ruːˈtiːn', partOfSpeech: 'n.' },
+      { en: 'non-negotiable', zh: '不可协商的，必须的', ipa: 'nɒn nɪˈgəʊʃəbəl', partOfSpeech: 'adj.' },
+      { en: 'holy grail', zh: '圣杯，最爱的产品', ipa: 'ˈhəʊli greɪl', partOfSpeech: 'n.' },
+      { en: 'cruelty-free', zh: '零残忍的（未动物实验）', ipa: 'ˈkruːəlti friː', partOfSpeech: 'adj.' },
+      { en: 'foundation', zh: '粉底 / 地基（双关）', ipa: 'faʊnˈdeɪʃən', partOfSpeech: 'n.' },
+      { en: 'tutorial', zh: '教程', ipa: 'tjuːˈtɔːriəl', partOfSpeech: 'n.' },
+      { en: 'sunscreen', zh: '防晒霜', ipa: 'ˈsʌnskriːn', partOfSpeech: 'n.' },
+    ],
+    tips: {
+      en: "Beauty vocabulary is full of fun expressions: 'Holy grail' means your absolute favorite product. 'My skin has never looked better' is a great natural phrase. When discussing beauty, be supportive — never criticize someone's choices directly.",
+      zh: '美妆词汇充满有趣的表达：Holy grail 指你绝对最爱的产品。My skin has never looked better 是很自然的表达。讨论美妆时要支持他人——不要直接批评别人的选择。',
+    },
+  },
+  {
+    id: 'shopping-clothes',
+    title: { en: 'Shopping for Clothes', zh: '买衣服' },
+    category: 'fashion',
+    level: 'beginner',
+    icon: 'ShoppingCart',
+    sentences: [
+      { en: "I prefer shopping in-store for clothes because I like to try things on first.", zh: '我买衣服更喜欢实体店，因为我想先试穿。', ipa: 'aɪ prɪˈfɜː ˈʃɒpɪŋ ɪn stɔː fɔː kləʊðz bɪˈkɒz aɪ laɪk tə traɪ θɪŋz ɒn fɜːst', tags: ['shopping', 'in-store'] },
+      { en: "Online shopping is dangerous — it's too easy to click 'buy now'!", zh: '网购太危险了——点"立即购买"太容易了！', ipa: 'ˈɒnlaɪn ˈʃɒpɪŋ ɪz ˈdeɪndʒərəs ɪts tuː ˈiːzi tə klɪk baɪ naʊ', tags: ['online', 'humor'] },
+      { en: "I always wait for sales before buying anything expensive. Patience pays off!", zh: '我总是在打折时才买贵的东西，耐心是有回报的！', ipa: 'aɪ ˈɔːlweɪz weɪt fɔː seɪlz bɪˈfɔː ˈbaɪɪŋ ˈeniθɪŋ ɪkˈspensɪv ˈpeɪʃəns peɪz ɒf', tags: ['sales', 'budget'] },
+      { en: "Do you have this in a smaller size? This one's a bit too big on me.", zh: '这件有更小号的吗？这件我穿有点大。', ipa: 'duː juː həv ðɪs ɪn ə ˈsmɔːlə saɪz ðɪs wʌnz ə bɪt tuː bɪg ɒn miː', tags: ['fitting', 'question'] },
+      { en: "I'm trying to be more mindful about my purchases. No more impulse buys!", zh: '我在努力更有意识地消费，不再冲动购买！', ipa: 'aɪm ˈtraɪɪŋ tə biː mɔː ˈmaɪndfəl əˈbaʊt maɪ ˈpɜːtʃəsɪz nəʊ mɔːr ˈɪmpʌls baɪz', tags: ['mindful', 'habit'] },
+      { en: "The fitting room lighting is always so unflattering. It's like they want you to feel bad!", zh: '试衣间的灯光总是那么丑化人，好像他们想让你感觉糟糕似的！', ipa: 'ðə ˈfɪtɪŋ ruːm ˈlaɪtɪŋ ɪz ˈɔːlweɪz səʊ ʌnˈflætərɪŋ ɪts laɪk ðeɪ wɒnt juː tə fiːl bæd', tags: ['fitting-room', 'humor'] },
+      { en: "I have a rule: if I don't absolutely love it in the store, I won't wear it at home.", zh: '我有个规则：如果在店里没有特别爱，回家也不会穿。', ipa: 'aɪ həv ə ruːl ɪf aɪ dəʊnt ˈæbsəluːtli lʌv ɪt ɪn ðə stɔː aɪ wəʊnt weər ɪt ət həʊm', tags: ['rule', 'advice'] },
+    ],
+    dialogues: [
+      {
+        title: { en: 'Shopping with a Friend', zh: '和朋友一起购物' },
+        lines: [
+          { speaker: 'A', en: "What do you think of this top? Be honest!", zh: '你觉得这件上衣怎么样？说实话！', ipa: 'wɒt duː juː θɪŋk əv ðɪs tɒp biː ˈɒnɪst' },
+          { speaker: 'B', en: "I think the color is nice, but the fit is a little off. Maybe try the next size down?", zh: '我觉得颜色不错，但版型有点不太对。也许试试小一号？', ipa: 'aɪ θɪŋk ðə ˈkʌlər ɪz naɪs bət ðə fɪt ɪz ə ˈlɪtəl ɒf ˈmeɪbiː traɪ ðə nekst saɪz daʊn' },
+          { speaker: 'A', en: "You're right. I don't think it's very flattering. Thanks for being honest!", zh: '你说得对，我觉得不太好看。谢谢你说实话！', ipa: 'jɔː raɪt aɪ dəʊnt θɪŋk ɪts ˈveri ˈflætərɪŋ θæŋks fɔː ˈbiːɪŋ ˈɒnɪst' },
+        ],
+      },
+    ],
+    vocabulary: [
+      { en: 'try on', zh: '试穿', ipa: 'traɪ ɒn', partOfSpeech: 'phrasal verb' },
+      { en: 'fit', zh: '版型，合身度', ipa: 'fɪt', partOfSpeech: 'n./v.' },
+      { en: 'flattering / unflattering', zh: '好看的 / 丑化人的', ipa: 'ˈflætərɪŋ / ʌnˈflætərɪŋ', partOfSpeech: 'adj.' },
+      { en: 'impulse buy', zh: '冲动消费', ipa: 'ˈɪmpʌls baɪ', partOfSpeech: 'n.' },
+      { en: 'pays off', zh: '得到回报', ipa: 'peɪz ɒf', partOfSpeech: 'phrasal verb' },
+      { en: 'mindful', zh: '有意识的，留心的', ipa: 'ˈmaɪndfəl', partOfSpeech: 'adj.' },
+      { en: 'size down/up', zh: '试小/大一码', ipa: 'saɪz daʊn/ʌp', partOfSpeech: 'phrase' },
+    ],
+    tips: {
+      en: "When shopping with friends, 'Be honest!' is the key phrase. 'It's not very flattering' is a polite way to say something doesn't look good. 'The fit is a little off' is gentler than 'it looks bad on you.'",
+      zh: '和朋友购物时，Be honest! 是关键短语。It\'s not very flattering 是委婉表示不好看的方式。The fit is a little off 比 it looks bad on you 更温和。',
+    },
+  },
+  {
+    id: 'accessories',
+    title: { en: 'Accessories & Jewelry', zh: '配饰和珠宝' },
+    category: 'fashion',
+    level: 'beginner',
+    icon: 'Gem',
+    sentences: [
+      { en: "I'm a minimalist when it comes to jewelry — just a simple necklace and maybe some earrings.", zh: '在首饰方面我是极简主义——就一条简单项链，也许加个耳环。', ipa: 'aɪm ə ˈmɪnɪməlɪst wen ɪt kʌmz tə ˈdʒuːəlri dʒʌst ə ˈsɪmpəl ˈnekləs ənd ˈmeɪbiː səm ˈɪərɪŋz', tags: ['jewelry', 'minimalist'] },
+      { en: "A good watch can really elevate a simple outfit.", zh: '一块好表真的能提升简单穿搭的档次。', ipa: 'ə gʊd wɒtʃ kən ˈrɪəli ˈelɪveɪt ə ˈsɪmpəl ˈaʊtfɪt', tags: ['watch', 'style-tip'] },
+      { en: "I have a thing for scarves — I probably own more than twenty of them.", zh: '我对围巾情有独钟——大概有20多条。', ipa: 'aɪ həv ə θɪŋ fɔː skɑːvz aɪ ˈprɒbəbli əʊn mɔː ðæn ˈtwenti əv ðəm', tags: ['scarves', 'collection'] },
+      { en: "The right bag can completely change the vibe of your whole look.", zh: '合适的包可以完全改变你整体造型的感觉。', ipa: 'ðə raɪt bæg kən kəmˈpliːtli tʃeɪndʒ ðə vaɪb əv jɔː həʊl lʊk', tags: ['bags', 'style'] },
+      { en: "I'm not a big fan of flashy accessories. I prefer things that are understated.", zh: '我不太喜欢浮夸的配饰，我更喜欢低调的东西。', ipa: 'aɪm nɒt ə bɪg fæn əv ˈflæʃi əkˈsesəriz aɪ prɪˈfɜː θɪŋz ðæt ɑːr ˌʌndəˈsteɪtɪd', tags: ['preference', 'subtle'] },
+      { en: "This bracelet has sentimental value — my grandmother gave it to me.", zh: '这个手链有感情价值——是我奶奶给我的。', ipa: 'ðɪs ˈbreɪslɪt həz ˌsentɪˈmentəl ˈvæljuː maɪ ˈgrændmʌðə geɪv ɪt tə miː', tags: ['sentimental', 'family'] },
+      { en: "Sunglasses are a year-round essential for me, not just in summer.", zh: '墨镜对我来说是全年必需品，不光是夏天。', ipa: 'ˈsʌnglɑːsɪz ɑːr ə jɪə raʊnd ɪˈsenʃəl fɔː miː nɒt dʒʌst ɪn ˈsʌmə', tags: ['sunglasses', 'essential'] },
+    ],
+    dialogues: [
+      {
+        title: { en: 'Noticing Someone\'s Accessories', zh: '注意到别人的配饰' },
+        lines: [
+          { speaker: 'A', en: "That's a beautiful necklace! Is there a story behind it?", zh: '这串项链很漂亮！背后有什么故事吗？', ipa: 'ðæts ə ˈbjuːtɪfəl ˈnekləs ɪz ðeər ə ˈstɔːri bɪˈhaɪnd ɪt' },
+          { speaker: 'B', en: "Actually, yes! I bought it from a local artisan when I was traveling in Mexico.", zh: '其实有的！这是我在墨西哥旅行时从一位当地手艺人那里买的。', ipa: 'ˈæktʃuəli jes aɪ bɔːt ɪt frəm ə ˈləʊkəl ˌɑːtɪˈzæn wen aɪ wəz ˈtrævəlɪŋ ɪn ˈmeksɪkəʊ' },
+          { speaker: 'A', en: "Wow, that makes it even more special. I love pieces with a story.", zh: '哇，这让它更特别了。我喜欢有故事的单品。', ipa: 'waʊ ðæt meɪks ɪt ˈiːvən mɔː ˈspeʃəl aɪ lʌv ˈpiːsɪz wɪð ə ˈstɔːri' },
+        ],
+      },
+    ],
+    vocabulary: [
+      { en: 'elevate', zh: '提升档次', ipa: 'ˈelɪveɪt', partOfSpeech: 'v.' },
+      { en: 'have a thing for', zh: '对……情有独钟', ipa: 'həv ə θɪŋ fɔː', partOfSpeech: 'idiom' },
+      { en: 'flashy', zh: '浮夸的，炫目的', ipa: 'ˈflæʃi', partOfSpeech: 'adj.' },
+      { en: 'understated', zh: '低调的，不张扬的', ipa: 'ˌʌndəˈsteɪtɪd', partOfSpeech: 'adj.' },
+      { en: 'sentimental value', zh: '感情价值', ipa: 'ˌsentɪˈmentəl ˈvæljuː', partOfSpeech: 'n.' },
+      { en: 'artisan', zh: '手艺人', ipa: 'ˌɑːtɪˈzæn', partOfSpeech: 'n.' },
+      { en: 'vibe', zh: '感觉，氛围', ipa: 'vaɪb', partOfSpeech: 'n.' },
+    ],
+    tips: {
+      en: "Asking 'Is there a story behind it?' is a wonderful way to compliment someone's accessory and start a deeper conversation. People love to share the stories behind their special items!",
+      zh: '问 Is there a story behind it? 是夸奖别人配饰并开启深入对话的绝佳方式。人们喜欢分享自己特别物品背后的故事！',
+    },
+  },
+];

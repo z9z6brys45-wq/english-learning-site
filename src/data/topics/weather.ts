@@ -1,0 +1,166 @@
+import type { Topic } from '../../types';
+
+export const weatherTopics: Topic[] = [
+  {
+    id: 'weather-talk',
+    title: { en: 'Weather Small Talk', zh: '天气闲聊' },
+    category: 'weather',
+    level: 'beginner',
+    icon: 'CloudSun',
+    sentences: [
+      { en: "Beautiful day, isn't it? Perfect weather for a walk.", zh: '天气真好，对吧？正适合散步。', ipa: 'ˈbjuːtɪfəl deɪ ˈɪzənt ɪt ˈpɜːfɪkt ˈweðə fɔːr ə wɔːk', tags: ['small-talk', 'positive'] },
+      { en: "It's freezing out there! I can't feel my fingers.", zh: '外面冷死了！我都感觉不到我的手指了。', ipa: 'ɪts ˈfriːzɪŋ aʊt ðeə aɪ kɑːnt fiːl maɪ ˈfɪŋgəz', tags: ['cold', 'exaggeration'] },
+      { en: "The weather has been so unpredictable lately — one minute it's sunny, the next it's pouring.", zh: '最近天气太变化无常了——一会儿晴，一会儿倾盆大雨。', ipa: 'ðə ˈweðə həz bɪn səʊ ˌʌnprɪˈdɪktəbəl ˈleɪtli wʌn ˈmɪnɪt ɪts ˈsʌni ðə nekst ɪts ˈpɔːrɪŋ', tags: ['unpredictable', 'complaint'] },
+      { en: "I hope the weather holds up for the weekend. We're planning a barbecue.", zh: '我希望周末天气能保持好，我们计划烧烤。', ipa: 'aɪ həʊp ðə ˈweðə həʊldz ʌp fɔː ðə ˈwiːkend wɪə ˈplænɪŋ ə ˈbɑːbɪkjuː', tags: ['hope', 'plans'] },
+      { en: "It's supposed to warm up by Thursday. About time!", zh: '据说周四会暖和起来，也该到时候了！', ipa: 'ɪts səˈpəʊzd tə wɔːm ʌp baɪ ˈθɜːzdeɪ əˈbaʊt taɪm', tags: ['forecast', 'expectation'] },
+      { en: "It's not the heat that gets me — it's the humidity.", zh: '我不怕热——我怕的是潮湿。', ipa: 'ɪts nɒt ðə hiːt ðæt gets miː ɪts ðə hjuːˈmɪdəti', tags: ['humidity', 'complaint'] },
+      { en: "What's the forecast looking like for tomorrow? Should I bring an umbrella?", zh: '明天的天气预报怎么样？我需要带伞吗？', ipa: 'wɒts ðə ˈfɔːkɑːst ˈlʊkɪŋ laɪk fɔː təˈmɒrəʊ ʃʊd aɪ brɪŋ ən ʌmˈbrelə', tags: ['question', 'forecast'] },
+      { en: "I love this kind of weather — crisp and cool, but not too cold.", zh: '我喜欢这种天气——清爽凉快，但不太冷。', ipa: 'aɪ lʌv ðɪs kaɪnd əv ˈweðə krɪsp ənd kuːl bət nɒt tuː kəʊld', tags: ['positive', 'description'] },
+      { en: "It's pouring down right now. I got soaked just walking to the car!", zh: '现在在下倾盆大雨，我走到车边就湿透了！', ipa: 'ɪts ˈpɔːrɪŋ daʊn raɪt naʊ aɪ gɒt səʊkt dʒʌst ˈwɔːkɪŋ tə ðə kɑː', tags: ['rain', 'personal'] },
+      { en: "I'll take this over scorching hot weather any day.", zh: '比起酷热的天气，我宁可要这样的天气。', ipa: 'aɪl teɪk ðɪs ˈəʊvə ˈskɔːtʃɪŋ hɒt ˈweðər ˈeni deɪ', tags: ['preference', 'comparison'] },
+    ],
+    dialogues: [
+      {
+        title: { en: 'Classic Weather Small Talk', zh: '经典天气闲聊' },
+        lines: [
+          { speaker: 'A', en: "Lovely weather we're having, isn't it?", zh: '天气真好啊，是吧？', ipa: 'ˈlʌvli ˈweðə wɪə ˈhævɪŋ ˈɪzənt ɪt' },
+          { speaker: 'B', en: "Absolutely gorgeous! Makes a nice change from all that rain last week.", zh: '确实太好了！比起上周一直下雨真是个好变化。', ipa: 'ˈæbsəluːtli ˈgɔːdʒəs meɪks ə naɪs tʃeɪndʒ frəm ɔːl ðæt reɪn lɑːst wiːk' },
+          { speaker: 'A', en: "Tell me about it! I thought I'd never see the sun again.", zh: '就是说啊！我以为再也见不到太阳了。', ipa: 'tel miː əˈbaʊt ɪt aɪ θɔːt aɪd ˈnevə siː ðə sʌn əˈgen' },
+          { speaker: 'B', en: "Fingers crossed it stays like this for the weekend.", zh: '祈祷周末天气能保持这样吧。', ipa: 'ˈfɪŋgəz krɒst ɪt steɪz laɪk ðɪs fɔː ðə ˈwiːkend' },
+        ],
+      },
+    ],
+    vocabulary: [
+      { en: 'freezing', zh: '极冷的', ipa: 'ˈfriːzɪŋ', partOfSpeech: 'adj.' },
+      { en: 'pouring (down)', zh: '下倾盆大雨', ipa: 'ˈpɔːrɪŋ', partOfSpeech: 'v.' },
+      { en: 'scorching', zh: '酷热的', ipa: 'ˈskɔːtʃɪŋ', partOfSpeech: 'adj.' },
+      { en: 'crisp', zh: '清爽的，凉爽的', ipa: 'krɪsp', partOfSpeech: 'adj.' },
+      { en: 'soaked', zh: '湿透的', ipa: 'səʊkt', partOfSpeech: 'adj.' },
+      { en: 'hold up', zh: '（天气）保持好', ipa: 'həʊld ʌp', partOfSpeech: 'phrasal verb' },
+      { en: 'unpredictable', zh: '不可预测的', ipa: 'ˌʌnprɪˈdɪktəbəl', partOfSpeech: 'adj.' },
+      { en: 'fingers crossed', zh: '祈祷好运，希望如此', ipa: 'ˈfɪŋgəz krɒst', partOfSpeech: 'idiom' },
+    ],
+    tips: {
+      en: "Weather small talk is THE classic English conversation starter. 'Lovely weather we're having' or 'Bit chilly today, isn't it?' are perfect openers. The tag question '..., isn't it?' makes it a conversation, not a statement. Always agree first, then add your thought.",
+      zh: '天气闲聊是英语中最经典的开场白。Lovely weather we\'re having 或 Bit chilly today, isn\'t it? 是完美的开场白。反义疑问句 ..., isn\'t it? 让它变成对话而不是陈述。总是先同意，再补充自己的想法。',
+    },
+  },
+  {
+    id: 'four-seasons',
+    title: { en: 'Four Seasons', zh: '四季' },
+    category: 'weather',
+    level: 'beginner',
+    icon: 'TreePine',
+    sentences: [
+      { en: "Spring is my favorite season — everything comes back to life.", zh: '春天是我最喜欢的季节——万物复苏。', ipa: 'sprɪŋ ɪz maɪ ˈfeɪvərɪt ˈsiːzən ˈevriθɪŋ kʌmz bæk tə laɪf', tags: ['spring', 'favorite'] },
+      { en: "I love it when the leaves change color in autumn. It's so stunning.", zh: '我喜欢秋天树叶变色的时候，太惊艳了。', ipa: 'aɪ lʌv ɪt wen ðə liːvz tʃeɪndʒ ˈkʌlər ɪn ˈɔːtəm ɪts səʊ ˈstʌnɪŋ', tags: ['autumn', 'beauty'] },
+      { en: "Summer in my hometown gets really hot — like 38 degrees with high humidity.", zh: '我家乡的夏天非常热——38度加上高湿度。', ipa: 'ˈsʌmər ɪn maɪ ˈhəʊmtaʊn gets ˈrɪəli hɒt laɪk ˈθɜːti eɪt dɪˈgriːz wɪð haɪ hjuːˈmɪdəti', tags: ['summer', 'hot'] },
+      { en: "I'm not a winter person. I can't stand being cold all the time.", zh: '我不适合冬天，受不了老是冻着。', ipa: 'aɪm nɒt ə ˈwɪntə ˈpɜːsən aɪ kɑːnt stænd ˈbiːɪŋ kəʊld ɔːl ðə taɪm', tags: ['winter', 'dislike'] },
+      { en: "There's something magical about the first snow of the season.", zh: '第一场雪总是有种魔力。', ipa: 'ðeəz ˈsʌmθɪŋ ˈmædʒɪkəl əˈbaʊt ðə fɜːst snəʊ əv ðə ˈsiːzən', tags: ['snow', 'winter'] },
+      { en: "I get really bad hay fever in the spring. It's the downside of all those flowers.", zh: '我春天花粉症很严重，这是那些花的坏处。', ipa: 'aɪ get ˈrɪəli bæd heɪ ˈfiːvər ɪn ðə sprɪŋ ɪts ðə ˈdaʊnsaɪd əv ɔːl ðəʊz ˈflaʊəz', tags: ['allergies', 'spring'] },
+      { en: "The best thing about autumn is cozy sweaters and hot drinks.", zh: '秋天最棒的就是温暖的毛衣和热饮。', ipa: 'ðə best θɪŋ əˈbaʊt ˈɔːtəm ɪz ˈkəʊzi ˈswetəz ənd hɒt drɪŋks', tags: ['autumn', 'cozy'] },
+      { en: "Which season do you prefer? I feel like everyone has a strong opinion about this.", zh: '你更喜欢哪个季节？感觉大家对季节都有很鲜明的意见。', ipa: 'wɪtʃ ˈsiːzən duː juː prɪˈfɜː aɪ fiːl laɪk ˈevriwʌn həz ə strɒŋ əˈpɪnjən əˈbaʊt ðɪs', tags: ['question', 'opinion'] },
+    ],
+    dialogues: [
+      {
+        title: { en: 'Comparing Favorite Seasons', zh: '比较喜欢的季节' },
+        lines: [
+          { speaker: 'A', en: "Are you a summer person or a winter person?", zh: '你是喜欢夏天的人还是喜欢冬天的人？', ipa: 'ɑː juː ə ˈsʌmə ˈpɜːsən ɔːr ə ˈwɪntə ˈpɜːsən' },
+          { speaker: 'B', en: "Definitely summer. I love long days and warm evenings. You?", zh: '绝对是夏天。我喜欢白天很长、晚上温暖的感觉。你呢？', ipa: 'ˈdefɪnətli ˈsʌmə aɪ lʌv lɒŋ deɪz ənd wɔːm ˈiːvnɪŋz juː' },
+          { speaker: 'A', en: "I'm an autumn person, actually. Not too hot, not too cold — just right.", zh: '我其实是秋天的人。不太热不太冷——刚刚好。', ipa: 'aɪm ən ˈɔːtəm ˈpɜːsən ˈæktʃuəli nɒt tuː hɒt nɒt tuː kəʊld dʒʌst raɪt' },
+        ],
+      },
+    ],
+    vocabulary: [
+      { en: 'hay fever', zh: '花粉症', ipa: 'heɪ ˈfiːvə', partOfSpeech: 'n.' },
+      { en: 'stunning', zh: '惊艳的，极美的', ipa: 'ˈstʌnɪŋ', partOfSpeech: 'adj.' },
+      { en: 'cozy', zh: '温馨舒适的', ipa: 'ˈkəʊzi', partOfSpeech: 'adj.' },
+      { en: "can't stand", zh: '受不了，无法忍受', ipa: 'kɑːnt stænd', partOfSpeech: 'phrase' },
+      { en: 'come back to life', zh: '复苏，恢复生机', ipa: 'kʌm bæk tə laɪf', partOfSpeech: 'idiom' },
+      { en: 'downside', zh: '缺点，不利方面', ipa: 'ˈdaʊnsaɪd', partOfSpeech: 'n.' },
+      { en: 'humidity', zh: '湿度', ipa: 'hjuːˈmɪdəti', partOfSpeech: 'n.' },
+    ],
+    tips: {
+      en: "When describing seasons, use sensory language: 'crisp autumn air', 'blazing summer sun', 'bitter winter cold'. 'I'm a [season] person' is a very natural way to express your seasonal preference.",
+      zh: '描述季节时用感官语言：crisp autumn air、blazing summer sun、bitter winter cold。I\'m a [season] person 是表达季节偏好的非常自然的方式。',
+    },
+  },
+  {
+    id: 'extreme-weather',
+    title: { en: 'Extreme Weather', zh: '极端天气' },
+    category: 'weather',
+    level: 'intermediate',
+    icon: 'CloudLightning',
+    sentences: [
+      { en: "We had a massive thunderstorm last night — the lightning was incredible.", zh: '昨晚我们经历了一场大雷暴——闪电太惊人了。', ipa: 'wiː həd ə ˈmæsɪv ˈθʌndəstɔːm lɑːst naɪt ðə ˈlaɪtnɪŋ wəz ɪnˈkredəbəl', tags: ['thunderstorm', 'experience'] },
+      { en: "The heatwave has been going on for two weeks now. I'm melting!", zh: '热浪已经持续两周了，我要融化了！', ipa: 'ðə ˈhiːtweɪv həz bɪn ˈgəʊɪŋ ɒn fɔː tuː wiːks naʊ aɪm ˈmeltɪŋ', tags: ['heatwave', 'hyperbole'] },
+      { en: "They issued a flood warning for the area. Better stay indoors today.", zh: '他们发布了大雨洪水警报，今天最好待在家里。', ipa: 'ðeɪ ˈɪʃuːd ə flʌd ˈwɔːnɪŋ fɔː ði ˈeəriə ˈbetə steɪ ˈɪndɔːz təˈdeɪ', tags: ['flood', 'warning'] },
+      { en: "The fog was so thick this morning I could barely see three feet ahead.", zh: '今天早上的雾太浓了，我几乎看不到三英尺远。', ipa: 'ðə fɒg wəz səʊ θɪk ðɪs ˈmɔːnɪŋ aɪ kʊd ˈbeəli siː θriː fiːt əˈhed', tags: ['fog', 'visibility'] },
+      { en: "Did you feel that earthquake yesterday? It was just a small tremor, but still scary.", zh: '你昨天感觉到地震了吗？只是个小震动，但还是挺吓人的。', ipa: 'dɪd juː fiːl ðæt ˈɜːθkweɪk ˈjestədeɪ ɪt wəz dʒʌst ə smɔːl ˈtremə bət stɪl ˈskeəri', tags: ['earthquake', 'experience'] },
+      { en: "The wind was howling all night. I barely got any sleep.", zh: '风刮了整晚，我几乎没睡着。', ipa: 'ðə wɪnd wəz ˈhaʊlɪŋ ɔːl naɪt aɪ ˈbeəli gɒt ˈeni sliːp', tags: ['wind', 'sleep'] },
+      { en: "We don't really get extreme weather where I'm from — it's pretty mild year-round.", zh: '我老家那边没有什么极端天气——全年都比较温和。', ipa: 'wiː dəʊnt ˈrɪəli get ɪkˈstriːm ˈweðə weər aɪm frɒm ɪts ˈprɪti maɪld jɪə raʊnd', tags: ['mild', 'comparison'] },
+    ],
+    dialogues: [
+      {
+        title: { en: 'Talking About a Storm', zh: '谈论暴风雨' },
+        lines: [
+          { speaker: 'A', en: "Did you see that lightning last night? It lit up the whole sky!", zh: '你昨晚看到那闪电了吗？整个天空都亮了！', ipa: 'dɪd juː siː ðæt ˈlaɪtnɪŋ lɑːst naɪt ɪt lɪt ʌp ðə həʊl skaɪ' },
+          { speaker: 'B', en: "I know! I've never seen anything like it. My power actually went out for a bit.", zh: '就是啊！从来没见过那样的。我家还断了一会儿电。', ipa: 'aɪ nəʊ aɪv ˈnevə siːn ˈeniθɪŋ laɪk ɪt maɪ ˈpaʊər ˈæktʃuəli went aʊt fɔːr ə bɪt' },
+          { speaker: 'A', en: "Same here. I was just sitting in the dark waiting for it to pass.", zh: '我也是，就坐在黑暗中等它过去。', ipa: 'seɪm hɪə aɪ wəz dʒʌst ˈsɪtɪŋ ɪn ðə dɑːk ˈweɪtɪŋ fɔːr ɪt tə pɑːs' },
+        ],
+      },
+    ],
+    vocabulary: [
+      { en: 'thunderstorm', zh: '雷暴', ipa: 'ˈθʌndəstɔːm', partOfSpeech: 'n.' },
+      { en: 'heatwave', zh: '热浪', ipa: 'ˈhiːtweɪv', partOfSpeech: 'n.' },
+      { en: 'flood warning', zh: '洪水警报', ipa: 'flʌd ˈwɔːnɪŋ', partOfSpeech: 'n.' },
+      { en: 'tremor', zh: '震动，小地震', ipa: 'ˈtremə', partOfSpeech: 'n.' },
+      { en: 'howling (wind)', zh: '（风）呼啸的', ipa: 'ˈhaʊlɪŋ', partOfSpeech: 'adj.' },
+      { en: 'power went out', zh: '停电了', ipa: 'ˈpaʊə went aʊt', partOfSpeech: 'phrase' },
+      { en: 'mild', zh: '温和的', ipa: 'maɪld', partOfSpeech: 'adj.' },
+    ],
+    tips: {
+      en: "Extreme weather stories are great conversation material — everyone has one! Use vivid language: 'the wind was howling', 'the rain was hammering down', 'the lightning lit up the sky'. Hyperbole like 'I'm melting!' is perfectly acceptable.",
+      zh: '极端天气故事是很好的聊天素材——每个人都有！用生动的语言：the wind was howling、the rain was hammering down、the lightning lit up the sky。像 I\'m melting! 这样的夸张表达完全可以接受。',
+    },
+  },
+  {
+    id: 'climate-change',
+    title: { en: 'Climate & Environment', zh: '气候与环境' },
+    category: 'weather',
+    level: 'intermediate',
+    icon: 'Globe',
+    sentences: [
+      { en: "The weather patterns have definitely been shifting. Summers feel much longer now.", zh: '天气模式确实在变化，夏天感觉变长了很多。', ipa: 'ðə ˈweðə ˈpætənz həv ˈdefɪnətli bɪn ˈʃɪftɪŋ ˈsʌməz fiːl mʌtʃ ˈlɒŋgə naʊ', tags: ['climate-change', 'observation'] },
+      { en: "I've been trying to reduce my carbon footprint — taking public transport more, eating less meat.", zh: '我一直在努力减少碳足迹——多乘公共交通，少吃肉。', ipa: 'aɪv bɪn ˈtraɪɪŋ tə rɪˈdjuːs maɪ ˈkɑːbən ˈfʊtprɪnt ˈteɪkɪŋ ˈpʌblɪk ˈtrænspɔːt mɔːr ˈiːtɪŋ les miːt', tags: ['action', 'eco-friendly'] },
+      { en: "It's scary to think about what the world might look like in 50 years.", zh: '想想50年后世界可能是什么样子真的很可怕。', ipa: 'ɪts ˈskeəri tə θɪŋk əˈbaʊt wɒt ðə wɜːld maɪt lʊk laɪk ɪn ˈfɪfti jɪəz', tags: ['future', 'concern'] },
+      { en: "I think small actions add up — if everyone does their part, it makes a difference.", zh: '我觉得小行动累积起来——如果每个人都尽一份力，就会有效果。', ipa: 'aɪ θɪŋk smɔːl ˈækʃənz æd ʌp ɪf ˈevriwʌn dʌz ðeə pɑːt ɪt meɪks ə ˈdɪfrəns', tags: ['optimism', 'action'] },
+      { en: "The air quality has been pretty bad lately. I check the AQI before going out now.", zh: '最近空气质量很不好，我现在出门前都会查看空气质量指数。', ipa: 'ði eə ˈkwɒləti həz bɪn ˈprɪti bæd ˈleɪtli aɪ tʃek ði eɪ kjuː aɪ bɪˈfɔː ˈgəʊɪŋ aʊt naʊ', tags: ['air-quality', 'habit'] },
+      { en: "Renewable energy is getting cheaper and more accessible. That gives me some hope.", zh: '可再生能源越来越便宜、越来越普及，这让我有一些希望。', ipa: 'rɪˈnjuːəbəl ˈenədʒi ɪz ˈgetɪŋ ˈtʃiːpər ənd mɔːr əkˈsesəbəl ðæt gɪvz miː səm həʊp', tags: ['hope', 'renewable'] },
+      { en: "What do you think is the most pressing environmental issue right now?", zh: '你觉得目前最紧迫的环境问题是什么？', ipa: 'wɒt duː juː θɪŋk ɪz ðə məʊst ˈpresɪŋ ɪnˌvaɪrənˈmentəl ˈɪʃuː raɪt naʊ', tags: ['question', 'opinion'] },
+    ],
+    dialogues: [
+      {
+        title: { en: 'Discussing Environmental Habits', zh: '讨论环保习惯' },
+        lines: [
+          { speaker: 'A', en: "Have you made any changes to be more eco-friendly?", zh: '你有没有做一些改变来更环保？', ipa: 'hæv juː meɪd ˈeni tʃeɪndʒɪz tə biː mɔːr ˈiːkəʊ ˈfrendli' },
+          { speaker: 'B', en: "A few things — I've switched to a reusable water bottle and I try to avoid single-use plastics.", zh: '有一些——我换成了可重复使用的水瓶，尽量不用一次性塑料。', ipa: 'ə fjuː θɪŋz aɪv swɪtʃt tə ə riːˈjuːzəbəl ˈwɔːtə ˈbɒtəl ənd aɪ traɪ tə əˈvɔɪd ˈsɪŋgəl juːs ˈplæstɪks' },
+          { speaker: 'A', en: "Every bit helps! I've started composting at home. It's easier than I thought.", zh: '每一点努力都有用！我开始在家堆肥了，比想象中容易。', ipa: 'ˈevri bɪt helps aɪv ˈstɑːtɪd ˈkɒmpɒstɪŋ ət həʊm ɪts ˈiːziə ðæn aɪ θɔːt' },
+        ],
+      },
+    ],
+    vocabulary: [
+      { en: 'carbon footprint', zh: '碳足迹', ipa: 'ˈkɑːbən ˈfʊtprɪnt', partOfSpeech: 'n.' },
+      { en: 'air quality / AQI', zh: '空气质量 / 空气质量指数', ipa: 'eə ˈkwɒləti', partOfSpeech: 'n.' },
+      { en: 'renewable energy', zh: '可再生能源', ipa: 'rɪˈnjuːəbəl ˈenədʒi', partOfSpeech: 'n.' },
+      { en: 'pressing issue', zh: '紧迫的问题', ipa: 'ˈpresɪŋ ˈɪʃuː', partOfSpeech: 'phrase' },
+      { en: 'single-use plastics', zh: '一次性塑料', ipa: 'ˈsɪŋgəl juːs ˈplæstɪks', partOfSpeech: 'n.' },
+      { en: 'compost', zh: '堆肥', ipa: 'ˈkɒmpɒst', partOfSpeech: 'v./n.' },
+      { en: 'eco-friendly', zh: '环保的', ipa: 'ˈiːkəʊ ˈfrendli', partOfSpeech: 'adj.' },
+    ],
+    tips: {
+      en: "Climate change can be a sensitive topic. Keep it light unless the other person signals deeper interest. 'I've been trying to...' is a great way to share your eco-habits without sounding preachy. 'Every bit helps' is a common encouraging phrase.",
+      zh: '气候变化可能是敏感话题。保持轻松，除非对方表示有兴趣深入。I\'ve been trying to... 是分享环保习惯的好方式，不显得说教。Every bit helps 是常见的鼓励用语。',
+    },
+  },
+];

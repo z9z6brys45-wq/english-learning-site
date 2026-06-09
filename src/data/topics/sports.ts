@@ -1,0 +1,166 @@
+import type { Topic } from '../../types';
+
+export const sportsTopics: Topic[] = [
+  {
+    id: 'exercise-habits',
+    title: { en: 'Exercise & Fitness Habits', zh: '运动健身习惯' },
+    category: 'sports',
+    level: 'beginner',
+    icon: 'Dumbbell',
+    sentences: [
+      { en: "I try to work out at least three times a week, but some weeks it just doesn't happen.", zh: '我尽量每周至少锻炼三次，但有些周就是做不到。', ipa: 'aɪ traɪ tə wɜːk aʊt ət liːst θriː taɪmz ə wiːk bət sʌm wiːks ɪt dʒʌst ˈdʌzənt ˈhæpən', tags: ['frequency', 'honest'] },
+      { en: "I'm not a gym person — I prefer outdoor activities like running or cycling.", zh: '我不是健身房型的人——我更喜欢户外活动，比如跑步或骑自行车。', ipa: 'aɪm nɒt ə dʒɪm ˈpɜːsən aɪ prɪˈfɜːr ˈaʊtdɔːr ækˈtɪvətiz laɪk ˈrʌnɪŋ ɔː ˈsaɪklɪŋ', tags: ['preference', 'outdoor'] },
+      { en: "I've been trying to get into yoga. It's harder than it looks!", zh: '我一直在尝试练瑜伽，比看起来难多了！', ipa: 'aɪv bɪn ˈtraɪɪŋ tə get ˈɪntə ˈjəʊgə ɪts ˈhɑːdə ðæn ɪt lʊks', tags: ['yoga', 'beginner'] },
+      { en: "I find it really hard to stay motivated, especially in winter when it's freezing outside.", zh: '我发现保持动力真的很难，尤其是冬天外面很冷的时候。', ipa: 'aɪ faɪnd ɪt ˈrɪəli hɑːd tə steɪ ˈməʊtɪveɪtɪd ɪˈspeʃəli ɪn ˈwɪntə wen ɪts ˈfriːzɪŋ ˈaʊtsaɪd', tags: ['motivation', 'winter'] },
+      { en: "Having a workout buddy makes a huge difference — you keep each other accountable.", zh: '有个健身伙伴帮助很大——你们互相监督。', ipa: 'ˈhævɪŋ ə ˈwɜːkaʊt ˈbʌdi meɪks ə hjuːdʒ ˈdɪfrəns juː kiːp iːtʃ ˈʌðər əˈkaʊntəbəl', tags: ['partner', 'accountability'] },
+      { en: "I recently started tracking my steps with a fitness app. It's surprisingly addictive.", zh: '我最近开始用健身App记录步数，出乎意料地让人上瘾。', ipa: 'aɪ ˈriːsəntli ˈstɑːtɪd ˈtrækɪŋ maɪ steps wɪð ə ˈfɪtnəs æp ɪts səˈpraɪzɪŋli əˈdɪktɪv', tags: ['app', 'tracking'] },
+      { en: "To be honest, the hardest part is just getting started. Once I'm out the door, I'm fine.", zh: '说实话，最难的部分就是开始。一旦出了门，我就没问题了。', ipa: 'tə biː ˈɒnɪst ðə ˈhɑːdɪst pɑːt ɪz dʒʌst ˈgetɪŋ ˈstɑːtɪd wʌns aɪm aʊt ðə dɔːr aɪm faɪn', tags: ['motivation', 'honest'] },
+      { en: "What do you do to stay active? I'm always looking for new ideas.", zh: '你怎么保持运动？我总是在寻找新点子。', ipa: 'wɒt duː juː duː tə steɪ ˈæktɪv aɪm ˈɔːlweɪz ˈlʊkɪŋ fɔː njuː aɪˈdɪəz', tags: ['question', 'advice'] },
+      { en: "I've been slacking off lately. I really need to get back into my routine.", zh: '我最近有点懈怠了，真的需要重新回到日常锻炼中。', ipa: 'aɪv bɪn ˈslækɪŋ ɒf ˈleɪtli aɪ ˈrɪəli niːd tə get bæk ˈɪntə maɪ ruːˈtiːn', tags: ['slacking', 'honest'] },
+      { en: "Exercise is my stress relief. On days I don't work out, I can really feel the difference.", zh: '运动是我的解压方式。不锻炼的日子里，我真的能感觉到不同。', ipa: 'ˈeksəsaɪz ɪz maɪ stres rɪˈliːf ɒn deɪz aɪ dəʊnt wɜːk aʊt aɪ kən ˈrɪəli fiːl ðə ˈdɪfrəns', tags: ['stress-relief', 'benefit'] },
+    ],
+    dialogues: [
+      {
+        title: { en: 'Discussing Fitness Routines', zh: '讨论健身习惯' },
+        lines: [
+          { speaker: 'A', en: "Do you work out regularly?", zh: '你定期锻炼吗？', ipa: 'duː juː wɜːk aʊt ˈregjʊləli' },
+          { speaker: 'B', en: "I try to! I go to the gym about four times a week after work.", zh: '我在努力！我下班后大概每周去四次健身房。', ipa: 'aɪ traɪ tuː aɪ gəʊ tə ðə dʒɪm əˈbaʊt fɔː taɪmz ə wiːk ˈɑːftə wɜːk' },
+          { speaker: 'A', en: "That's impressive! I can barely manage twice a week.", zh: '真厉害！我一周两次都很勉强。', ipa: 'ðæts ɪmˈpresɪv aɪ kən ˈbeəli ˈmænɪdʒ twaɪs ə wiːk' },
+          { speaker: 'B', en: "It's all about building the habit. Start small and be consistent.", zh: '关键就是养成习惯。从小做起，保持一致性。', ipa: 'ɪts ɔːl əˈbaʊt ˈbɪldɪŋ ðə ˈhæbɪt stɑːt smɔːl ənd biː kənˈsɪstənt' },
+        ],
+      },
+    ],
+    vocabulary: [
+      { en: 'work out', zh: '锻炼', ipa: 'wɜːk aʊt', partOfSpeech: 'phrasal verb' },
+      { en: 'stay motivated', zh: '保持动力', ipa: 'steɪ ˈməʊtɪveɪtɪd', partOfSpeech: 'phrase' },
+      { en: 'accountable', zh: '负责的，对……有交代的', ipa: 'əˈkaʊntəbəl', partOfSpeech: 'adj.' },
+      { en: 'slack off', zh: '懈怠，偷懒', ipa: 'slæk ɒf', partOfSpeech: 'phrasal verb' },
+      { en: 'get back into', zh: '重新开始（做某件事）', ipa: 'get bæk ˈɪntə', partOfSpeech: 'phrase' },
+      { en: 'workout buddy', zh: '健身伙伴', ipa: 'ˈwɜːkaʊt ˈbʌdi', partOfSpeech: 'n.' },
+      { en: 'consistent', zh: '坚持的，持续的', ipa: 'kənˈsɪstənt', partOfSpeech: 'adj.' },
+      { en: 'addictive', zh: '让人上瘾的', ipa: 'əˈdɪktɪv', partOfSpeech: 'adj.' },
+    ],
+    tips: {
+      en: "'Work out' (phrasal verb) is the casual way to say exercise. 'I've been slacking off' is a very natural, self-deprecating way to admit you haven't been exercising. 'Get back into it' means to resume a habit you used to have.",
+      zh: 'Work out（短语动词）是锻炼的口语说法。I\'ve been slacking off 是很自然、自嘲地承认自己没有在锻炼的表达。Get back into it 指恢复以前的习惯。',
+    },
+  },
+  {
+    id: 'team-sports',
+    title: { en: 'Team Sports', zh: '团队运动' },
+    category: 'sports',
+    level: 'beginner',
+    icon: 'Trophy',
+    sentences: [
+      { en: "I used to play basketball in high school — I was on the school team.", zh: '我高中时打过篮球——我是校队的。', ipa: 'aɪ juːzd tə pleɪ ˈbɑːskɪtbɔːl ɪn haɪ skuːl aɪ wəz ɒn ðə skuːl tiːm', tags: ['basketball', 'school'] },
+      { en: "I'm a huge soccer fan. I never miss a match during the World Cup.", zh: '我是个超级足球迷，世界杯期间从不落下一场比赛。', ipa: 'aɪm ə hjuːdʒ ˈsɒkə fæn aɪ ˈnevə mɪs ə mætʃ ˈdjʊərɪŋ ðə wɜːld kʌp', tags: ['soccer', 'world-cup'] },
+      { en: "I don't play much these days, but I love watching sports with friends.", zh: '我现在不怎么打球了，但我喜欢和朋友一起看体育比赛。', ipa: 'aɪ dəʊnt pleɪ mʌtʃ ðiːz deɪz bət aɪ lʌv ˈwɒtʃɪŋ spɔːts wɪð frendz', tags: ['watching', 'social'] },
+      { en: "There's nothing like the atmosphere of a live game — the energy is electric.", zh: '没有什么比现场比赛的气氛更棒的了——能量感十足。', ipa: 'ðeəz ˈnʌθɪŋ laɪk ði ˈætməsfɪər əv ə laɪv geɪm ði ˈenədʒi ɪz ɪˈlektrɪk', tags: ['live-sport', 'excitement'] },
+      { en: "Team sports teach you so much about communication and working together.", zh: '团队运动教会你很多关于沟通和合作的东西。', ipa: 'tiːm spɔːts tiːtʃ juː səʊ mʌtʃ əˈbaʊt kəˌmjuːnɪˈkeɪʃən ənd ˈwɜːkɪŋ təˈgeðə', tags: ['lesson', 'teamwork'] },
+      { en: "I've been thinking about joining a local recreational league — just for fun.", zh: '我一直在想加入一个本地的娱乐联赛——就为了好玩。', ipa: 'aɪv bɪn ˈθɪŋkɪŋ əˈbaʊt ˈdʒɔɪnɪŋ ə ˈləʊkəl ˌrekriˈeɪʃənəl liːg dʒʌst fɔː fʌn', tags: ['plans', 'casual'] },
+      { en: "Which team are you rooting for this season? I'm a Liverpool fan myself.", zh: '这个赛季你支持哪个队？我本人是利物浦球迷。', ipa: 'wɪtʃ tiːm ɑː juː ˈruːtɪŋ fɔː ðɪs ˈsiːzən aɪm ə ˈlɪvəpuːl fæn maɪˈself', tags: ['question', 'fandom'] },
+    ],
+    dialogues: [
+      {
+        title: { en: 'Talking About Sports Teams', zh: '聊体育队伍' },
+        lines: [
+          { speaker: 'A', en: "Did you catch the game last night? What a match!", zh: '你昨晚看比赛了吗？太精彩了！', ipa: 'dɪd juː kætʃ ðə geɪm lɑːst naɪt wɒt ə mætʃ' },
+          { speaker: 'B', en: "I know! I was on the edge of my seat the whole time.", zh: '就是！我全程紧张得不行。', ipa: 'aɪ nəʊ aɪ wəz ɒn ði edʒ əv maɪ siːt ðə həʊl taɪm' },
+          { speaker: 'A', en: "That last-minute goal was insane! I still can't believe it.", zh: '那个绝杀进球太疯狂了！我还是不敢相信。', ipa: 'ðæt lɑːst ˈmɪnɪt gəʊl wəz ɪnˈseɪn aɪ stɪl kɑːnt bɪˈliːv ɪt' },
+        ],
+      },
+    ],
+    vocabulary: [
+      { en: 'root for', zh: '支持（队伍）', ipa: 'ruːt fɔː', partOfSpeech: 'phrasal verb' },
+      { en: 'on the edge of my seat', zh: '紧张兴奋得坐不住', ipa: 'ɒn ði edʒ əv maɪ siːt', partOfSpeech: 'idiom' },
+      { en: 'catch the game', zh: '看比赛', ipa: 'kætʃ ðə geɪm', partOfSpeech: 'phrase' },
+      { en: 'recreational league', zh: '娱乐联赛', ipa: 'ˌrekriˈeɪʃənəl liːg', partOfSpeech: 'n.' },
+      { en: 'atmosphere', zh: '氛围', ipa: 'ˈætməsfɪə', partOfSpeech: 'n.' },
+      { en: 'last-minute', zh: '最后一刻的', ipa: 'lɑːst ˈmɪnɪt', partOfSpeech: 'adj.' },
+    ],
+    tips: {
+      en: "Sports talk is huge in English-speaking countries. 'Did you catch the game?' is the universal opener. Know your audience — 'soccer' in the US, 'football' in the UK. 'Root for' means to support/cheer for a team.",
+      zh: '体育话题在英语国家非常重要。Did you catch the game? 是通用开场白。注意受众——美国说soccer，英国说football。Root for 意思是支持/为某队加油。',
+    },
+  },
+  {
+    id: 'gym-workout',
+    title: { en: 'Gym & Workout', zh: '健身房锻炼' },
+    category: 'sports',
+    level: 'beginner',
+    icon: 'Barbell',
+    sentences: [
+      { en: "I just signed up for a gym membership. Let's see how long this motivation lasts!", zh: '我刚办了健身房会员，看看这动力能持续多久吧！', ipa: 'aɪ dʒʌst saɪnd ʌp fɔːr ə dʒɪm ˈmembəʃɪp lets siː haʊ lɒŋ ðɪs ˌməʊtɪˈveɪʃən lɑːsts', tags: ['membership', 'humor'] },
+      { en: "I usually do a mix of cardio and strength training. Balance is key.", zh: '我通常有氧和力量训练都做，平衡是关键。', ipa: 'aɪ ˈjuːʒuəli duː ə mɪks əv ˈkɑːdiəʊ ənd streŋθ ˈtreɪnɪŋ ˈbæləns ɪz kiː', tags: ['cardio', 'strength'] },
+      { en: "I've been trying to improve my deadlift form. It's all about technique.", zh: '我一直在努力改进我的硬拉姿势，关键是技巧。', ipa: 'aɪv bɪn ˈtraɪɪŋ tə ɪmˈpruːv maɪ ˈdedlɪft fɔːm ɪts ɔːl əˈbaʊt tekˈniːk', tags: ['deadlift', 'technique'] },
+      { en: "Leg day is brutal, but it's my favorite. No pain, no gain, right?", zh: '练腿日很残酷，但是我的最爱。不付出就没有收获，对吧？', ipa: 'leg deɪ ɪz ˈbruːtəl bət ɪts maɪ ˈfeɪvərɪt nəʊ peɪn nəʊ geɪn raɪt', tags: ['leg-day', 'motivation'] },
+      { en: "I always warm up with some dynamic stretching before hitting the weights.", zh: '我每次举铁前都用动态伸展来热身。', ipa: 'aɪ ˈɔːlweɪz wɔːm ʌp wɪð səm daɪˈnæmɪk ˈstretʃɪŋ bɪˈfɔː ˈhɪtɪŋ ðə weɪts', tags: ['warm-up', 'routine'] },
+      { en: "The gym is packed on Monday evenings — everyone's trying to be healthy after the weekend!", zh: '周一晚上健身房爆满——大家在周末后都想健康起来！', ipa: 'ðə dʒɪm ɪz pækt ɒn ˈmʌndeɪ ˈiːvnɪŋz ˈevriwʌnz ˈtraɪɪŋ tə biː ˈhelθi ˈɑːftə ðə ˈwiːkend', tags: ['observation', 'humor'] },
+      { en: "I've been seeing some progress — I can finally do a full set of pull-ups!", zh: '我看到了一些进步——终于能做一整套引体向上了！', ipa: 'aɪv bɪn ˈsiːɪŋ səm ˈprəʊgres aɪ kən ˈfaɪnəli duː ə fʊl set əv ˈpʊl ʌps', tags: ['progress', 'achievement'] },
+      { en: "What does your workout routine look like? Do you follow a specific program?", zh: '你的训练计划是什么样的？你遵循特定的方案吗？', ipa: 'wɒt dʌz jɔː ˈwɜːkaʊt ruːˈtiːn lʊk laɪk duː juː ˈfɒləʊ ə spəˈsɪfɪk ˈprəʊgræm', tags: ['question', 'routine'] },
+    ],
+    dialogues: [
+      {
+        title: { en: 'At the Gym', zh: '在健身房' },
+        lines: [
+          { speaker: 'A', en: "Hey, are you using this rack? How many sets do you have left?", zh: '嘿，你还在用这个架子吗？还剩几组？', ipa: 'heɪ ɑː juː ˈjuːzɪŋ ðɪs ræk haʊ ˈmeni sets duː juː həv left' },
+          { speaker: 'B', en: "Just one more set! You're welcome to work in if you want.", zh: '只剩一组了！你想的话可以交替用。', ipa: 'dʒʌst wʌn mɔː set jɔː ˈwelkəm tə wɜːk ɪn ɪf juː wɒnt' },
+          { speaker: 'A', en: "Thanks, I'd appreciate that. I'll wait for you to finish first.", zh: '谢谢，那太好了。我先等你做完。', ipa: 'θæŋks aɪd əˈpriːʃieɪt ðæt aɪl weɪt fɔː juː tə ˈfɪnɪʃ fɜːst' },
+        ],
+      },
+    ],
+    vocabulary: [
+      { en: 'cardio', zh: '有氧运动', ipa: 'ˈkɑːdiəʊ', partOfSpeech: 'n.' },
+      { en: 'strength training', zh: '力量训练', ipa: 'streŋθ ˈtreɪnɪŋ', partOfSpeech: 'n.' },
+      { en: 'no pain, no gain', zh: '不付出就没有收获', ipa: 'nəʊ peɪn nəʊ geɪn', partOfSpeech: 'proverb' },
+      { en: 'packed', zh: '拥挤的，爆满的', ipa: 'pækt', partOfSpeech: 'adj.' },
+      { en: 'work in (at the gym)', zh: '在健身房交替使用器械', ipa: 'wɜːk ɪn', partOfSpeech: 'phrasal verb' },
+      { en: 'warm up', zh: '热身', ipa: 'wɔːm ʌp', partOfSpeech: 'phrasal verb' },
+      { en: 'brutal', zh: '残酷的，非常辛苦的', ipa: 'ˈbruːtəl', partOfSpeech: 'adj.' },
+      { en: 'sign up for', zh: '报名，注册', ipa: 'saɪn ʌp fɔː', partOfSpeech: 'phrasal verb' },
+    ],
+    tips: {
+      en: "Gym etiquette in English-speaking countries: always ask 'How many sets do you have left?' before using equipment. 'Work in' means taking turns on the same equipment. Always wipe down machines after use!",
+      zh: '英语国家健身房礼仪：使用器械前一定要问 How many sets do you have left?。Work in 指交替使用同一器械。用完器械后一定要擦干净！',
+    },
+  },
+  {
+    id: 'outdoor-activities',
+    title: { en: 'Outdoor Activities', zh: '户外活动' },
+    category: 'sports',
+    level: 'beginner',
+    icon: 'Mountain',
+    sentences: [
+      { en: "Hiking is my happy place. There's something so peaceful about being out in nature.", zh: '徒步是我的快乐源泉，在大自然中有些东西真的很令人平静。', ipa: 'ˈhaɪkɪŋ ɪz maɪ ˈhæpi pleɪs ðeəz ˈsʌmθɪŋ səʊ ˈpiːsfəl əˈbaʊt ˈbiːɪŋ aʊt ɪn ˈneɪtʃə', tags: ['hiking', 'nature'] },
+      { en: "I went camping for the first time last summer — it was a disaster, but also so much fun.", zh: '去年夏天我第一次去露营——简直一团糟，但也很好玩。', ipa: 'aɪ went ˈkæmpɪŋ fɔː ðə fɜːst taɪm lɑːst ˈsʌmər ɪt wəz ə dɪˈzɑːstə bət ˈɔːlsəʊ səʊ mʌtʃ fʌn', tags: ['camping', 'first-time'] },
+      { en: "I try to go for a run along the river at least twice a week. The view never gets old.", zh: '我尽量每周至少两次沿着河边跑步，那景色永远不会腻。', ipa: 'aɪ traɪ tə gəʊ fɔːr ə rʌn əˈlɒŋ ðə ˈrɪvər ət liːst twaɪs ə wiːk ðə vjuː ˈnevə gets əʊld', tags: ['running', 'scenery'] },
+      { en: "Rock climbing is so addictive — it's like solving a puzzle with your body.", zh: '攀岩太让人上瘾了——就像用身体解谜一样。', ipa: 'rɒk ˈklaɪmɪŋ ɪz səʊ əˈdɪktɪv ɪts laɪk ˈsɒlvɪŋ ə ˈpʌzəl wɪð jɔː ˈbɒdi', tags: ['climbing', 'analogy'] },
+      { en: "I'm not really the outdoorsy type, but I do enjoy a nice walk in the park.", zh: '我不太是户外型的人，但我确实喜欢在公园里散个步。', ipa: 'aɪm nɒt ˈrɪəli ði aʊtˈdɔːzi taɪp bət aɪ duː ɪnˈdʒɔɪ ə naɪs wɔːk ɪn ðə pɑːk', tags: ['honest', 'casual'] },
+      { en: "Have you ever tried scuba diving? It's like entering a completely different world.", zh: '你试过潜水吗？就像进入了一个完全不同的世界。', ipa: 'hæv juː ˈevə traɪd ˈskuːbə ˈdaɪvɪŋ ɪts laɪk ˈentərɪŋ ə kəmˈpliːtli ˈdɪfrənt wɜːld', tags: ['diving', 'question'] },
+      { en: "The best hikes are the ones that end with an amazing view. Makes all the effort worth it.", zh: '最好的徒步旅行是那些终点有绝美风景的，一切努力都值了。', ipa: 'ðə best haɪks ɑː ðə wʌnz ðæt end wɪð ən əˈmeɪzɪŋ vjuː meɪks ɔːl ði ˈefət wɜːθ ɪt', tags: ['hiking', 'reward'] },
+    ],
+    dialogues: [
+      {
+        title: { en: 'Planning an Outdoor Trip', zh: '计划户外旅行' },
+        lines: [
+          { speaker: 'A', en: "A bunch of us are going hiking this Sunday. You should join!", zh: '我们一群人这周日去徒步，你应该一起来！', ipa: 'ə bʌntʃ əv ʌs ɑː ˈgəʊɪŋ ˈhaɪkɪŋ ðɪs ˈsʌndeɪ juː ʃʊd dʒɔɪn' },
+          { speaker: 'B', en: "That sounds amazing! What's the difficulty level? I'm a bit out of shape.", zh: '听起来很棒！难度怎么样？我最近体能有点退步。', ipa: 'ðæt saʊndz əˈmeɪzɪŋ wɒts ðə ˈdɪfɪkəlti ˈlevəl aɪm ə bɪt aʊt əv ʃeɪp' },
+          { speaker: 'A', en: "It's pretty beginner-friendly. Nothing too intense, just a nice day out.", zh: '挺适合初学者的，不太剧烈，就是一天愉快的户外活动。', ipa: 'ɪts ˈprɪti bɪˈgɪnə ˈfrendli ˈnʌθɪŋ tuː ɪnˈtens dʒʌst ə naɪs deɪ aʊt' },
+        ],
+      },
+    ],
+    vocabulary: [
+      { en: 'happy place', zh: '快乐的地方（比喻），心灵的归宿', ipa: 'ˈhæpi pleɪs', partOfSpeech: 'n.' },
+      { en: 'outdoorsy', zh: '喜欢户外活动的', ipa: 'aʊtˈdɔːzi', partOfSpeech: 'adj.' },
+      { en: 'never gets old', zh: '永远不会腻', ipa: 'ˈnevə gets əʊld', partOfSpeech: 'phrase' },
+      { en: 'out of shape', zh: '体能退步了，身材走样', ipa: 'aʊt əv ʃeɪp', partOfSpeech: 'phrase' },
+      { en: 'a bunch of us', zh: '我们一群人', ipa: 'ə bʌntʃ əv ʌs', partOfSpeech: 'phrase' },
+      { en: 'beginner-friendly', zh: '适合初学者的', ipa: 'bɪˈgɪnə ˈfrendli', partOfSpeech: 'adj.' },
+      { en: 'worth it', zh: '值得的', ipa: 'wɜːθ ɪt', partOfSpeech: 'phrase' },
+    ],
+    tips: {
+      en: "'Happy place' is a great idiom — it means somewhere (physical or mental) that makes you feel at peace. 'The view never gets old' is a lovely way to say something remains beautiful no matter how many times you see it.",
+      zh: 'Happy place 是个很棒的习语——指让你感到平静的地方（物理或心理的）。The view never gets old 是表达某事物无论看多少次都很美的可爱说法。',
+    },
+  },
+];
